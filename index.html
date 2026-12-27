@@ -1,300 +1,2157 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>TREND BANK · 视觉专区</title>
-<link rel="stylesheet" href="css/style.css?v=20261030I">
-<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>2027 春节海外备货作战指南 · 半托管本地仓</title>
+<meta name="description" content="2027 春节海外备货作战指南：提前锁货、守住售罄红线、春节不断链。" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600;700;900&family=Barlow+Condensed:wght@600;700;800&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --ink:#1c0e0b;
+  --ink-soft:#3c2a23;
+  --paper:#f6f0e4;
+  --paper-2:#ece3d2;
+  --card:#fffdf8;
+  --crimson:#9c1a12;
+  --crimson-2:#740f0a;
+  --verm:#d4472f;
+  --gold:#c39b52;
+  --gold-soft:#e7d3a8;
+  --muted:#7d6b5d;
+  --line:#e3d7c3;
+  --serif:"Noto Serif SC","Songti SC","STSong","SimSun",serif;
+  --sans:"PingFang SC","HarmonyOS Sans SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  --num:"Barlow Condensed","DIN Alternate","Arial Narrow",sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background-color:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.75;-webkit-font-smoothing:antialiased;overflow-x:hidden;
+  background-image:linear-gradient(rgba(28,14,11,.028) 1px,transparent 1px),linear-gradient(90deg,rgba(28,14,11,.028) 1px,transparent 1px);
+  background-size:56px 56px;}
+body::after{content:"";position:fixed;inset:0;z-index:3;pointer-events:none;opacity:.55;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)' opacity='0.045'/%3E%3C/svg%3E");}
+h1,h2,h3,h4,h5,p,figure,ol,ul{margin:0}
+ol,ul{list-style:none;padding:0}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+button{font-family:inherit}
+.num{font-family:var(--num);font-variant-numeric:tabular-nums}
+.wrap{width:min(1160px,calc(100% - 48px));margin:0 auto}
+@media(max-width:640px){.wrap{width:calc(100% - 30px)}}
+
+/* ---------- sidebar nav ---------- */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:80;background:linear-gradient(90deg,var(--crimson),var(--gold));transition:width .08s linear}
+.sidebar{position:fixed;left:0;top:0;bottom:0;width:248px;z-index:75;display:flex;flex-direction:column;padding:30px 20px 22px;overflow-y:auto;overflow-x:hidden;
+  background:radial-gradient(120% 55% at 0% 0%,rgba(196,48,32,.24),transparent 62%),radial-gradient(80% 50% at 100% 100%,rgba(195,155,82,.10),transparent 60%),linear-gradient(180deg,#200e0a 0%,#180907 55%,#100605 100%);
+  color:#f0e4cf;border-right:1px solid rgba(195,155,82,.24);box-shadow:6px 0 30px rgba(20,7,5,.18)}
+.sidebar::before{content:"";position:absolute;top:0;right:6px;bottom:0;width:1px;background:linear-gradient(180deg,transparent,rgba(195,155,82,.22) 20%,rgba(195,155,82,.22) 80%,transparent);pointer-events:none}
+.sb-brand{display:flex;align-items:flex-start;gap:10px;text-decoration:none;color:#f6ecda;font-family:var(--serif);font-weight:900;font-size:16px;line-height:1.55;letter-spacing:.03em;white-space:nowrap}
+.sb-brand .bdot{width:9px;height:9px;border-radius:50%;background:var(--verm);box-shadow:0 0 0 4px rgba(212,71,47,.18);margin-top:7px;flex:none}
+.sb-brand em{font-style:normal;color:var(--gold-soft);font-size:13px;font-weight:600;letter-spacing:.12em}
+.sb-brand:hover em{color:#fff}
+.sb-kicker{margin-top:36px;padding:0 12px;font-family:var(--num);font-size:11px;letter-spacing:.24em;color:rgba(231,211,168,.62);text-transform:uppercase}
+.sb-nav{display:flex;flex-direction:column;gap:3px;margin-top:10px}
+.sb-nav a{position:relative;display:flex;align-items:center;gap:12px;padding:11px 12px;border-radius:8px;text-decoration:none;color:rgba(240,228,207,.7);font-size:14.5px;letter-spacing:.03em;transition:background .25s,color .25s,transform .25s}
+.sb-nav a .sb-num{font-family:var(--num);font-size:12.5px;letter-spacing:.06em;color:rgba(195,155,82,.72);transition:color .25s}
+.sb-nav a:hover{background:rgba(255,240,220,.055);color:#fff6e8;transform:translateX(2px)}
+.sb-nav a:hover .sb-num{color:var(--gold-soft)}
+.sb-nav a.active{background:linear-gradient(90deg,rgba(156,26,18,.75),rgba(156,26,18,.28));color:#fff6e8;box-shadow:inset 0 0 0 1px rgba(212,71,47,.42)}
+.sb-nav a.active::before{content:"";position:absolute;left:-20px;top:8px;bottom:8px;width:3px;border-radius:0 2px 2px 0;background:var(--gold)}
+.sb-nav a.active .sb-num{color:var(--gold-soft)}
+.sb-foot{margin-top:auto;padding-top:20px}
+.sb-foot::before{content:"";display:block;height:1px;margin-bottom:18px;background:linear-gradient(90deg,rgba(195,155,82,.42),transparent)}
+.sb-prog-top{display:flex;justify-content:space-between;align-items:baseline;font-size:11.5px;letter-spacing:.12em;color:rgba(240,228,207,.55)}
+.sb-prog-top b{font-family:var(--num);font-size:15px;letter-spacing:.02em;color:var(--gold-soft);font-weight:700}
+.sb-prog{height:2px;margin-top:8px;background:rgba(255,240,220,.12);border-radius:2px;overflow:hidden}
+.sb-prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--verm),var(--gold));transition:width .08s linear}
+.sb-top{display:inline-flex;align-items:center;gap:6px;margin-top:18px;font-size:12.5px;letter-spacing:.06em;color:rgba(240,228,207,.62);text-decoration:none;transition:color .25s}
+.sb-top:hover{color:var(--gold-soft)}
+
+/* mobile top bar + drawer */
+.topbar{display:none;position:fixed;top:0;left:0;right:0;z-index:60;height:56px;align-items:center;background:rgba(246,240,228,.86);backdrop-filter:blur(14px) saturate(1.25);-webkit-backdrop-filter:blur(14px) saturate(1.25);border-bottom:1px solid rgba(28,14,11,.09)}
+.topbar-in{display:flex;align-items:center;gap:12px;height:56px}
+.topbar .brand{display:flex;align-items:center;gap:8px;font-family:var(--serif);font-weight:900;font-size:14px;letter-spacing:.03em;white-space:nowrap}
+.topbar .bdot{width:8px;height:8px;border-radius:50%;background:var(--crimson);box-shadow:0 0 0 4px rgba(156,26,18,.12);flex:none}
+.navcur{margin-left:auto;font-size:12px;color:var(--crimson);font-weight:700;letter-spacing:.06em;white-space:nowrap}
+.sb-toggle{display:grid;place-content:center;gap:4px;width:38px;height:38px;flex:none;padding:0;border:1px solid rgba(28,14,11,.16);border-radius:9px;background:transparent;cursor:pointer;transition:border-color .25s,background .25s}
+.sb-toggle span{display:block;width:16px;height:1.5px;background:var(--ink);border-radius:2px;transition:transform .3s,opacity .3s}
+.sb-toggle:hover{border-color:var(--crimson);background:rgba(156,26,18,.06)}
+.sb-toggle:hover span{background:var(--crimson)}
+body.nav-open .sb-toggle span:nth-child(1){transform:translateY(5.5px) rotate(45deg)}
+body.nav-open .sb-toggle span:nth-child(2){opacity:0}
+body.nav-open .sb-toggle span:nth-child(3){transform:translateY(-5.5px) rotate(-45deg)}
+.sb-backdrop{display:none}
+@media(min-width:981px){
+  html{scroll-padding-top:16px}
+  body{padding-left:248px}
+  #progress{left:248px}
+  .topbar{display:none}
+}
+@media(max-width:980px){
+  html{scroll-padding-top:68px}
+  #progress{left:0}
+  .topbar{display:flex}
+  .sidebar{width:min(82vw,300px);z-index:90;transform:translateX(-102%);transition:transform .4s cubic-bezier(.2,.75,.2,1);box-shadow:14px 0 44px rgba(15,5,4,.35)}
+  body.nav-open .sidebar{transform:none}
+  .sb-backdrop{display:block;position:fixed;inset:0;z-index:85;background:rgba(20,8,6,.55);opacity:0;pointer-events:none;transition:opacity .3s}
+  body.nav-open .sb-backdrop{opacity:1;pointer-events:auto}
+  body.nav-open{overflow:hidden}
+}
+@media(max-width:400px){.topbar .brand{display:none}.navcur{margin-left:0}}
+
+/* ---------- reveal ---------- */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .75s ease,transform .8s cubic-bezier(.2,.75,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.stagger>*{opacity:0;transform:translateY(20px);transition:opacity .65s ease,transform .75s cubic-bezier(.2,.75,.2,1)}
+.stagger.in>*{opacity:1;transform:none}
+.stagger.in>*:nth-child(2){transition-delay:.07s}
+.stagger.in>*:nth-child(3){transition-delay:.14s}
+.stagger.in>*:nth-child(4){transition-delay:.21s}
+.stagger.in>*:nth-child(5){transition-delay:.28s}
+.stagger.in>*:nth-child(6){transition-delay:.35s}
+.stagger.in>*:nth-child(7){transition-delay:.42s}
+.stagger.in>*:nth-child(8){transition-delay:.49s}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden;color:#f6ecda;padding:120px 0 90px;
+  background:radial-gradient(110% 80% at 88% 6%,rgba(196,48,32,.38),transparent 58%),radial-gradient(90% 70% at 4% 96%,rgba(120,20,12,.72),transparent 60%),linear-gradient(170deg,#1b0b09 0%,#25100c 52%,#140706 100%);}
+.hero-glow{position:absolute;right:-14%;top:-18%;width:min(72vw,760px);aspect-ratio:1;border-radius:50%;
+  background:radial-gradient(circle at 35% 35%,rgba(255,126,88,.22),rgba(150,26,18,.07) 55%,transparent 70%);filter:blur(6px);animation:breathe 9s ease-in-out infinite;pointer-events:none}
+@keyframes breathe{0%,100%{transform:scale(1);opacity:.82}50%{transform:scale(1.08);opacity:1}}
+.hero-year{position:absolute;right:-3%;bottom:-7%;font-family:var(--num);font-size:min(44vw,530px);line-height:.75;color:transparent;-webkit-text-stroke:1px rgba(245,220,170,.09);letter-spacing:-.02em;pointer-events:none;user-select:none}
+.hero-inner{position:relative;z-index:2}
+.hero-stamp{position:absolute;right:clamp(10px,6.5vw,110px);top:clamp(110px,19vh,210px);width:clamp(92px,9.5vw,126px);aspect-ratio:1;border:3px solid rgba(214,71,47,.55);border-radius:12px;display:grid;place-items:center;text-align:center;transform:rotate(8deg);z-index:1;
+  color:rgba(240,164,134,.86);font-family:var(--serif);font-weight:900;font-size:clamp(17px,2vw,26px);line-height:1.2;letter-spacing:.1em;background:rgba(214,71,47,.05)}
+.hero-stamp::after{content:"";position:absolute;inset:6px;border:1px solid rgba(214,71,47,.4);border-radius:7px}
+@media(max-width:1000px){.hero-stamp{display:none}}
+.hero-tag{font-size:12.5px;letter-spacing:.26em;color:rgba(243,233,215,.62);margin-bottom:clamp(18px,3vw,34px)}
+.hero-title{font-family:var(--serif);font-weight:900;font-size:clamp(46px,9.4vw,116px);line-height:1.02;letter-spacing:.02em}
+.hero-title .l1{display:block;color:#f9f0dd}
+.hero-title .l2{display:block;background:linear-gradient(180deg,#f7dda7 6%,#c8913c 94%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-rule{width:76px;height:3px;background:var(--gold);margin:clamp(22px,3.4vw,38px) 0 clamp(16px,2.2vw,22px)}
+.hero-sub{font-size:clamp(16px,1.8vw,22px);letter-spacing:.06em;color:rgba(247,238,221,.92);font-weight:600}
+.hero-meta{font-size:clamp(12px,1.15vw,14px);letter-spacing:.08em;color:rgba(243,233,215,.5);margin-top:10px}
+.hero-stats{display:flex;gap:clamp(22px,5.5vw,72px);margin-top:clamp(30px,4.6vw,54px);flex-wrap:wrap}
+.hero-stat b{display:block;font-family:var(--num);font-size:clamp(40px,5.4vw,68px);line-height:.95;font-weight:800;color:var(--gold-soft);font-variant-numeric:tabular-nums;letter-spacing:.01em}
+.hero-stat b small{font-size:.42em;font-family:var(--sans);font-weight:600;margin-left:3px}
+.hero-stat span{display:block;font-size:clamp(11.5px,1.05vw,13.5px);letter-spacing:.1em;color:rgba(243,233,215,.6);margin-top:9px}
+.scroll-cue{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);z-index:2;display:flex;flex-direction:column;align-items:center;gap:8px;color:rgba(243,233,215,.5);font-size:11px;letter-spacing:.28em;text-decoration:none}
+.scroll-cue i{display:block;width:1px;height:38px;background:linear-gradient(180deg,rgba(243,233,215,.5),transparent);animation:cue 2.2s ease-in-out infinite}
+@keyframes cue{0%,100%{opacity:.3;transform:scaleY(.6);transform-origin:top}50%{opacity:1;transform:scaleY(1);transform-origin:top}}
+.hero-anim{opacity:0;animation:rise .95s cubic-bezier(.2,.75,.2,1) forwards}
+@keyframes rise{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+
+/* ---------- section basics ---------- */
+.block{padding:clamp(54px,8vw,104px) 0;position:relative}
+.block + .block{border-top:1px solid rgba(28,14,11,.08)}
+.chapter{display:flex;align-items:flex-end;gap:clamp(14px,2.2vw,26px);padding-top:18px;border-top:2px solid var(--ink);margin-bottom:clamp(30px,4vw,48px)}
+.ch-num{font-family:var(--num);font-size:clamp(56px,8vw,106px);line-height:.76;font-weight:800;color:var(--crimson);letter-spacing:-.02em}
+.ch-kicker{font-size:11.5px;letter-spacing:.28em;color:var(--muted)}
+.ch-title{font-family:var(--serif);font-weight:900;font-size:clamp(30px,4.6vw,58px);line-height:1.05;letter-spacing:.03em;margin-top:4px}
+.ch-sub{margin-top:8px;color:var(--muted);font-size:clamp(13px,1.25vw,16px);letter-spacing:.02em}
+.sub{margin-top:clamp(40px,5.6vw,72px)}
+.sub:first-of-type{margin-top:0}
+.subhead{display:flex;align-items:baseline;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:clamp(16px,2vw,24px)}
+.subhead h3{font-family:var(--serif);font-weight:900;font-size:clamp(21px,2.5vw,31px);line-height:1.32;letter-spacing:.01em}
+.tag{display:inline-block;font-size:12px;letter-spacing:.1em;color:var(--muted);border:1px solid var(--line);padding:4px 11px;border-radius:999px;background:rgba(255,255,255,.55);white-space:nowrap}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(18px,2.4vw,34px);box-shadow:0 1px 0 rgba(0,0,0,.02),0 22px 48px -38px rgba(70,24,12,.55)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:clamp(18px,2vw,26px);position:relative;transition:transform .35s cubic-bezier(.2,.75,.2,1),box-shadow .35s,border-color .35s}
+.card:hover{transform:translateY(-3px);border-color:rgba(156,26,18,.35);box-shadow:0 24px 46px -32px rgba(110,20,10,.5)}
+.hint{font-size:13px;line-height:1.7;color:var(--muted);margin-top:14px}
+.hint b{color:var(--ink-soft)}
+.verdict{display:flex;gap:12px;align-items:flex-start;margin-top:clamp(18px,2.4vw,26px);padding:16px 20px;border-radius:14px;color:#fff6e6;font-weight:600;line-height:1.68;font-size:clamp(14px,1.3vw,16px);
+  background:linear-gradient(100deg,#851310,#a71d13);box-shadow:0 16px 34px -22px rgba(130,20,10,.85)}
+.verdict::before{content:"→";flex:0 0 auto;color:var(--gold-soft);font-family:var(--num);font-size:1.1em;line-height:1.5}
+.noteband{padding:16px 20px;border-radius:14px;background:rgba(195,155,82,.12);border-left:4px solid var(--gold);font-size:clamp(13.5px,1.25vw,15px);line-height:1.75;margin-top:18px}
+.noteband b{color:var(--crimson)}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+@media(max-width:900px){.g3,.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.g2,.g3,.g4{grid-template-columns:1fr}}
+
+/* ---------- TOC ---------- */
+.toc-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:clamp(26px,3.4vw,40px)}
+.toc-title{font-family:var(--serif);font-weight:900;font-size:clamp(34px,5vw,64px);line-height:1;letter-spacing:.04em}
+.toc-en{font-family:var(--num);font-size:13px;letter-spacing:.5em;color:var(--muted)}
+.toc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.toc-item{display:flex;flex-direction:column;gap:4px;padding:24px 22px 22px;border:1px solid var(--line);border-radius:16px;background:var(--card);text-decoration:none;transition:background .35s,color .35s,border-color .35s,transform .35s cubic-bezier(.2,.75,.2,1),box-shadow .35s;position:relative;overflow:hidden}
+.toc-item:hover{background:var(--crimson);border-color:var(--crimson);color:#fff7ea;transform:translateY(-5px);box-shadow:0 26px 44px -28px rgba(110,18,10,.75)}
+.toc-num{font-family:var(--num);font-size:38px;line-height:1;font-weight:800;color:var(--gold)}
+.toc-item:hover .toc-num{color:var(--gold-soft)}
+.toc-title2{font-family:var(--serif);font-weight:900;font-size:22px;letter-spacing:.04em;margin-top:6px}
+.toc-desc{font-size:13px;line-height:1.6;color:var(--muted);margin-top:4px}
+.toc-item:hover .toc-desc{color:rgba(255,247,234,.75)}
+.toc-arrow{margin-top:14px;font-family:var(--num);font-size:14px;letter-spacing:.1em;color:var(--gold)}
+@media(max-width:860px){.toc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.toc{grid-template-columns:1fr}}
+
+/* ---------- chart ---------- */
+.chart-wrap{position:relative;margin-top:6px}
+.chart-wrap svg{width:100%;height:auto;overflow:visible}
+.chart-tip{position:absolute;top:0;left:0;transform:translate(-50%,-118%);background:var(--ink);color:#f7eedb;padding:6px 11px;border-radius:9px;font-size:12px;line-height:1.4;white-space:nowrap;pointer-events:none;opacity:0;transition:opacity .18s;z-index:5;box-shadow:0 12px 24px -14px rgba(0,0,0,.7)}
+.chart-tip b{font-family:var(--num);font-size:15px;color:var(--gold-soft);letter-spacing:.03em}
+.chart-node{transition:r .2s}
+.trend-line{fill:none;stroke:var(--crimson);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.trend-area{fill:url(#areaGrad)}
+.chart-axis text{font-family:var(--num);font-size:14px;fill:#8a7868;letter-spacing:.02em}
+.chart-grid line{stroke:rgba(28,14,11,.09);stroke-width:1}
+.chart-evt text{font-family:var(--sans);font-size:12.5px;font-weight:700;fill:var(--crimson);paint-order:stroke;stroke:#fffdf8;stroke-width:5px;stroke-linejoin:round}
+.chart-evt line{stroke:rgba(156,26,18,.4);stroke-width:1;stroke-dasharray:3 4}
+.chart-evt circle{fill:var(--crimson);stroke:#fffdf8;stroke-width:2.5}
+.events{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:20px}
+.evcard{border-top:2px solid var(--crimson);padding:12px 4px 0}
+.evcard b{display:block;font-family:var(--num);font-size:22px;line-height:1.1;font-weight:800;color:var(--crimson);letter-spacing:.02em}
+.evcard span{display:block;font-size:11.5px;letter-spacing:.12em;color:var(--muted);margin-bottom:4px}
+.evcard p{font-size:13px;line-height:1.6;color:var(--ink-soft);margin-top:4px}
+@media(max-width:700px){.events{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* ---------- months timeline ---------- */
+.months{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:8px}
+.month{background:rgba(28,14,11,.025);border-radius:12px;padding:10px 8px;min-height:120px;display:flex;flex-direction:column;gap:6px;border:1px solid transparent}
+.m-label{font-family:var(--num);font-size:15px;font-weight:700;color:var(--muted);letter-spacing:.04em;padding-left:2px}
+.chip{display:block;border-radius:7px;padding:5px 6px;font-size:11px;line-height:1.3;text-align:center;letter-spacing:.01em}
+.chip.p1{background:linear-gradient(180deg,#a31d13,#8a1410);color:#fff6e6;font-weight:700;box-shadow:0 6px 14px -10px rgba(120,20,10,.9)}
+.chip.re{background:rgba(255,253,248,.85);color:var(--ink-soft);border:1px solid var(--line)}
+.chip.special{background:transparent;border:1px dashed var(--gold);color:#8a6a2e;font-weight:700}
+.chip.p1special{background:linear-gradient(180deg,#a31d13,#8a1410);color:#fff6e6;font-weight:700}
+.chip small{display:block;font-family:var(--num);font-size:11px;opacity:.72;letter-spacing:.03em}
+@media(max-width:900px){.months{grid-template-columns:repeat(6,minmax(0,1fr))}}
+@media(max-width:560px){.months{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* ---------- T-45 cards ---------- */
+.trow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:20px}
+.tcard{display:flex;gap:14px;align-items:flex-start;padding:18px 20px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.tcard .tno{font-family:var(--num);font-size:30px;font-weight:800;color:var(--gold);line-height:1}
+.tcard h4{font-size:15px;font-weight:800;letter-spacing:.03em}
+.tcard p{font-size:13px;line-height:1.6;color:var(--muted);margin-top:3px}
+@media(max-width:760px){.trow{grid-template-columns:1fr}}
+
+/* ---------- demand bars ---------- */
+.dbars{display:flex;flex-direction:column;gap:20px}
+.dbar-row{display:grid;grid-template-columns:150px 1fr 92px;align-items:center;gap:16px}
+.dbar-label{font-size:14px;font-weight:700;letter-spacing:.02em;line-height:1.35}
+.dbar-label small{display:block;font-weight:400;font-size:11.5px;color:var(--muted)}
+.dbar-track{height:24px;border-radius:999px;background:rgba(28,14,11,.06);overflow:hidden}
+.dbar-fill{height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,#8d1610,#d4472f);transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+.dbar-row:nth-child(2) .dbar-fill{transition-delay:.12s}
+.dbar-row:nth-child(3) .dbar-fill{transition-delay:.24s}
+.dbar-val{font-family:var(--num);font-size:30px;font-weight:800;color:var(--crimson);text-align:right;line-height:1}
+.dbar-val small{font-size:.55em}
+.in .dbar-fill{width:var(--w)}
+.split-callout{display:grid;grid-template-columns:1fr auto 1fr;gap:18px;align-items:center;margin-top:26px;padding:20px 22px;border-radius:16px;background:rgba(28,14,11,.035);border:1px solid var(--line)}
+.sc-col{font-size:13.5px;line-height:1.7;color:var(--ink-soft)}
+.sc-col b{display:block;font-size:12px;letter-spacing:.16em;color:var(--muted);margin-bottom:4px}
+.sc-big{font-family:var(--num);font-size:clamp(44px,6vw,72px);font-weight:800;color:var(--crimson);line-height:.9;text-align:center}
+.sc-big small{display:block;font-family:var(--sans);font-size:11px;letter-spacing:.14em;color:var(--muted);font-weight:600;margin-top:6px}
+@media(max-width:720px){.split-callout{grid-template-columns:1fr;text-align:left}.sc-big{text-align:left}}
+
+/* ---------- wipe cards ---------- */
+.wipe-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.wipe{display:flex;flex-direction:column;padding:20px 18px;border-radius:16px;background:var(--card);border:1px solid var(--line);position:relative;overflow:hidden}
+.wipe .rate{font-size:12px;letter-spacing:.12em;color:var(--muted)}
+.wipe .rate b{font-family:var(--num);font-size:18px;color:var(--ink);margin-left:4px;letter-spacing:.02em}
+.wipe .val{font-family:var(--num);font-size:clamp(44px,5vw,62px);line-height:1;font-weight:800;color:var(--crimson);margin:12px 0 2px}
+.wipe .val small{font-size:.46em}
+.wipe .fml{font-size:11.5px;color:var(--muted);font-family:var(--num);letter-spacing:.03em}
+.wipe .bar{margin-top:16px;height:84px;display:flex;align-items:flex-end}
+.wipe .bar i{display:block;width:100%;height:0;border-radius:6px 6px 0 0;background:linear-gradient(180deg,#d4472f,#8d1610);transition:height 1s cubic-bezier(.2,.8,.2,1)}
+.wipe-grid.in .wipe .bar i{height:var(--h)}
+.wipe-grid.in .wipe:nth-child(2) .bar i{transition-delay:.1s}
+.wipe-grid.in .wipe:nth-child(3) .bar i{transition-delay:.2s}
+.wipe-grid.in .wipe:nth-child(4) .bar i{transition-delay:.3s}
+.wipe.warn{background:linear-gradient(160deg,#8a1410,#5f0c09);border-color:#5f0c09;color:#fff3e3}
+.wipe.warn .rate,.wipe.warn .fml{color:rgba(255,243,227,.65)}
+.wipe.warn .rate b,.wipe.warn .val{color:#f7dda7}
+.wipe.warn .bar i{background:linear-gradient(180deg,#f0c98a,#c8913c)}
+@media(max-width:820px){.wipe-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.wipe-grid{grid-template-columns:1fr}}
+
+/* ---------- mode cards ---------- */
+.mode{display:flex;flex-direction:column;gap:14px;padding:clamp(20px,2.4vw,30px);border-radius:18px;border:1px solid var(--line);background:var(--card);position:relative;overflow:hidden}
+.mode::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px}
+.mode.a::before{background:linear-gradient(180deg,var(--crimson),var(--verm))}
+.mode.b::before{background:linear-gradient(180deg,var(--gold),#a9822f)}
+.mode-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.mode-k{font-family:var(--num);font-size:44px;line-height:.9;font-weight:800;color:rgba(156,26,18,.2)}
+.mode.b .mode-k{color:rgba(195,155,82,.38)}
+.mode h4{font-family:var(--serif);font-size:clamp(20px,2.2vw,26px);font-weight:900;letter-spacing:.02em;line-height:1.3}
+.mode .lead{font-size:14px;color:var(--muted);margin-top:2px}
+.mode dl{margin:0;display:flex;flex-direction:column;gap:10px}
+.mode dl > div{display:grid;grid-template-columns:64px 1fr;gap:10px;font-size:13.5px;line-height:1.65}
+.mode dt{font-weight:800;color:var(--crimson);font-size:12.5px;letter-spacing:.05em;padding-top:2px}
+.mode.b dt{color:#8a6a2e}
+.mode dd{margin:0;color:var(--ink-soft)}
+.mode .keyact{margin-top:auto;padding:11px 14px;border-radius:10px;background:rgba(156,26,18,.07);font-size:13px;font-weight:700;color:var(--crimson);letter-spacing:.01em}
+.mode.b .keyact{background:rgba(195,155,82,.14);color:#7d5f22}
+.choose{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:16px}
+.choose div{padding:14px 16px;border-radius:12px;background:rgba(28,14,11,.035);font-size:13px;line-height:1.6;border:1px dashed rgba(28,14,11,.14)}
+.choose div b{display:block;font-size:11px;letter-spacing:.14em;color:var(--muted);margin-bottom:2px}
+@media(max-width:760px){.choose{grid-template-columns:1fr}}
+
+/* ---------- breakpoints ---------- */
+.breaklist{position:relative;padding-left:66px}
+.breaklist::before{content:"";position:absolute;left:24px;top:8px;bottom:8px;width:1px;background:linear-gradient(180deg,rgba(156,26,18,.5),rgba(156,26,18,.1))}
+.bp{position:relative;padding:0 0 30px}
+.bp:last-child{padding-bottom:0}
+.bp-num{position:absolute;left:-66px;top:-2px;width:50px;height:50px;border-radius:50%;background:var(--card);border:1.5px solid var(--crimson);display:grid;place-items:center;font-family:var(--num);font-size:19px;font-weight:800;color:var(--crimson);box-shadow:0 0 0 6px var(--paper)}
+.bp h4{font-family:var(--serif);font-size:clamp(19px,2.1vw,24px);font-weight:900;letter-spacing:.02em}
+.bp p{font-size:14px;line-height:1.72;color:var(--ink-soft);margin-top:6px;max-width:760px}
+.bp .handle{display:inline-flex;gap:8px;align-items:baseline;margin-top:10px;padding:7px 14px;border-radius:999px;background:rgba(195,155,82,.14);border:1px solid rgba(195,155,82,.35);font-size:13px;line-height:1.5}
+.bp .handle b{font-size:11px;letter-spacing:.14em;color:#8a6a2e;flex:0 0 auto}
+
+/* ---------- gantt ---------- */
+.legend{display:flex;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--muted);margin-bottom:8px}
+.legend i{display:inline-block;width:22px;height:10px;border-radius:3px;margin-right:6px;vertical-align:middle}
+.legend .sea{background:linear-gradient(90deg,#8f1710,#b62217)}
+.legend .air{background:linear-gradient(90deg,#c39b52,#b8862f)}
+.legend .dead{border-left:2px dashed var(--crimson);width:0;height:14px;border-radius:0}
+.gantt-scroll{overflow-x:auto;padding-bottom:10px;-webkit-overflow-scrolling:touch}
+.gantt{min-width:780px;padding-top:10px}
+.gantt-axis{position:relative;margin-left:136px;height:30px;border-bottom:1px solid var(--line);margin-bottom:14px}
+.gantt-axis span{position:absolute;top:2px;transform:translateX(-50%);font-family:var(--num);font-size:14px;color:var(--muted);white-space:nowrap;letter-spacing:.03em}
+.gantt-axis span.end{transform:translateX(-100%);color:var(--crimson);font-weight:800}
+.gantt-row{display:flex;align-items:center;margin-bottom:14px}
+.gantt-label{width:136px;flex:0 0 136px;padding-right:12px}
+.gantt-label b{display:block;font-size:16px;font-weight:800;letter-spacing:.03em}
+.gantt-label span{display:block;font-family:var(--num);font-size:12.5px;color:var(--muted);line-height:1.35;letter-spacing:.02em}
+.gantt-track{position:relative;flex:1;height:54px;background:rgba(28,14,11,.035);border-radius:10px}
+.gantt-grid{position:absolute;top:0;bottom:0;width:1px;background:rgba(28,14,11,.07)}
+.gantt-dead{position:absolute;top:-18px;bottom:-18px;width:0;border-left:2px dashed var(--crimson);left:100%;z-index:3}
+.gantt-dead::after{content:"2/5 到仓";position:absolute;top:-20px;left:-34px;font-size:11px;font-weight:800;color:var(--crimson);white-space:nowrap}
+.gantt-bar{position:absolute;top:11px;height:32px;border-radius:7px;display:flex;align-items:center;justify-content:center;font-family:var(--num);font-size:14px;font-weight:700;color:#fff8ec;letter-spacing:.04em;white-space:nowrap;box-shadow:0 8px 16px -10px rgba(0,0,0,.5);transition:filter .25s,transform .25s}
+.gantt-bar:hover{filter:brightness(1.08)}
+.gantt-bar.sea{background:linear-gradient(90deg,#8f1710,#b62217)}
+.gantt-bar.air{background:linear-gradient(90deg,#c39b52,#b8862f);color:#fff9ec}
+.swipe-hint{display:none;font-size:11.5px;color:var(--muted);letter-spacing:.08em;margin-top:4px}
+@media(max-width:820px){.swipe-hint{display:block}}
+
+/* ---------- flow bar ---------- */
+.flowbar{display:flex;height:60px;border-radius:14px;overflow:hidden;gap:3px;background:rgba(28,14,11,.04);padding:4px}
+.flowseg{display:flex;align-items:center;justify-content:center;border-radius:10px;font-family:var(--num);font-size:20px;font-weight:800;color:#fff7e8;letter-spacing:.02em;min-width:0;transition:flex-grow .5s ease,filter .2s}
+.flowseg:hover{filter:brightness(1.1)}
+.stages{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:18px}
+.stage{border-top:2px solid var(--line);padding-top:12px}
+.stage .sd{font-family:var(--num);font-size:16px;font-weight:700;letter-spacing:.03em;color:var(--crimson)}
+.stage h4{font-size:15px;font-weight:800;margin-top:4px;letter-spacing:.02em}
+.stage p{font-size:12.5px;line-height:1.62;color:var(--muted);margin-top:4px}
+@media(max-width:860px){.stages{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.stages{grid-template-columns:1fr}}
+@media(max-width:520px){.flowbar{height:46px}.flowseg{font-size:14px}}
+
+/* ---------- formulas ---------- */
+.formula{font-family:var(--serif);font-size:clamp(15px,1.6vw,19px);line-height:1.75;color:var(--ink);letter-spacing:.01em}
+.formula .op{color:var(--crimson);font-weight:900;padding:0 2px}
+.formula .v{font-family:var(--num);font-weight:800;color:var(--crimson);letter-spacing:.02em}
+.formula-block{display:block;padding:10px 14px;border-radius:10px;background:rgba(156,26,18,.055);margin-top:10px}
+.fmlcard{display:flex;flex-direction:column;gap:8px;padding:clamp(18px,2vw,26px);border-radius:16px;border:1px solid var(--line);background:var(--card)}
+.fmlcard.b{background:linear-gradient(160deg,rgba(156,26,18,.06),rgba(156,26,18,.015));border-color:rgba(156,26,18,.2)}
+.fmlcard .fl{display:flex;align-items:center;gap:10px;font-size:12.5px;letter-spacing:.08em;color:var(--muted)}
+.fmlcard .fl b{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:8px;background:var(--crimson);color:#fff6e6;font-family:var(--num);font-size:15px;flex:0 0 auto}
+.fmlcard.b .fl b{background:#8a6a2e}
+.fmlcard h4{font-family:var(--serif);font-size:clamp(17px,1.8vw,21px);font-weight:900;letter-spacing:.02em}
+.fmlnote{font-size:12.5px;line-height:1.7;color:var(--muted)}
+.fmlnote b{color:var(--ink-soft)}
+.notes3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
+.note3{padding:16px 18px;border-radius:12px;background:var(--card);border:1px solid var(--line);border-left:3px solid var(--gold)}
+.note3 h5{font-size:14px;font-weight:800;letter-spacing:.04em}
+.note3 p{font-size:12.5px;line-height:1.65;color:var(--muted);margin-top:4px}
+@media(max-width:760px){.notes3{grid-template-columns:1fr}}
+
+/* ---------- coefficient bars ---------- */
+.coef{display:flex;flex-direction:column;gap:16px}
+.coef-row{display:grid;grid-template-columns:190px 1fr 92px;align-items:center;gap:16px}
+.coef-name{font-size:14px;font-weight:700;line-height:1.35}
+.coef-name small{display:block;font-weight:400;font-size:11.5px;color:var(--muted);margin-top:1px}
+.coef-track{position:relative;height:26px;border-radius:8px;background:rgba(28,14,11,.055)}
+.coef-track::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(28,14,11,.09) 0 1px,transparent 1px 25%)}
+.coef-span{position:absolute;top:4px;height:18px;border-radius:6px;background:linear-gradient(90deg,#a31d13,#d4472f);opacity:0;transform:scaleX(.4);transform-origin:left;transition:opacity .5s,transform .7s cubic-bezier(.2,.8,.2,1)}
+.coef-grid.in .coef-span{opacity:1;transform:scaleX(1)}
+.coef-grid.in .coef-row:nth-child(2) .coef-span{transition-delay:.1s}
+.coef-grid.in .coef-row:nth-child(3) .coef-span{transition-delay:.2s}
+.coef-grid.in .coef-row:nth-child(4) .coef-span{transition-delay:.3s}
+.coef-span.cool{background:linear-gradient(90deg,#b8862f,#d9b46a)}
+.coef-span.warm{background:linear-gradient(90deg,#8a6a2e,#c39b52)}
+.coef-val{font-family:var(--num);font-size:24px;font-weight:800;color:var(--crimson);text-align:right;line-height:1}
+.coef-axis{display:grid;grid-template-columns:190px 1fr 92px;gap:16px;margin-top:10px}
+.coef-axis .ticks{display:flex;justify-content:space-between;font-family:var(--num);font-size:12px;color:var(--muted)}
+@media(max-width:720px){.coef-row{grid-template-columns:112px 1fr 62px;gap:10px}.coef-axis{display:none}.coef-val{font-size:19px}}
+
+/* ---------- buffer table ---------- */
+.btable{width:100%;border-collapse:collapse;font-size:14px}
+.btable th{text-align:left;font-size:11.5px;letter-spacing:.08em;color:var(--muted);font-weight:600;padding:0 12px 10px;border-bottom:1px solid var(--line)}
+.btable td{padding:14px 12px;border-bottom:1px solid var(--line);font-family:var(--num);font-size:20px;font-weight:700;letter-spacing:.02em}
+.btable td:first-child{font-family:var(--sans);font-size:15px;font-weight:800}
+.btable td small{font-family:var(--sans);font-size:12px;font-weight:500;color:var(--muted);margin-left:2px}
+.btable td.hi{color:var(--crimson)}
+.btable tr:last-child td{border-bottom:none}
+.warnline{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.warnbox{padding:16px 18px;border-radius:12px;background:linear-gradient(120deg,rgba(156,26,18,.09),rgba(156,26,18,.03));border:1px solid rgba(156,26,18,.18)}
+.warnbox b{display:block;font-family:var(--num);font-size:34px;line-height:1;font-weight:800;color:var(--crimson)}
+.warnbox span{display:block;font-size:12.5px;color:var(--ink-soft);margin-top:6px}
+@media(max-width:640px){.warnline{grid-template-columns:1fr}.btable td{font-size:17px}}
+
+/* ---------- steps3 ---------- */
+.steps3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.step3{position:relative;padding:22px 20px;border-radius:16px;background:var(--card);border:1px solid var(--line);overflow:hidden}
+.step3 .sno{font-family:var(--num);font-size:56px;line-height:.8;font-weight:800;color:rgba(156,26,18,.14);position:absolute;right:14px;top:10px}
+.step3 h4{font-size:17px;font-weight:800;letter-spacing:.02em;position:relative}
+.step3 p{font-size:13.2px;line-height:1.68;color:var(--ink-soft);margin-top:8px;position:relative;max-width:92%}
+.step3 .path{display:inline-block;margin-top:12px;font-size:11.5px;color:var(--crimson);letter-spacing:.02em;background:rgba(156,26,18,.07);padding:4px 9px;border-radius:6px;position:relative}
+@media(max-width:760px){.steps3{grid-template-columns:1fr}}
+
+/* ---------- rank list ---------- */
+.ranklist{display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.rank{display:grid;grid-template-columns:56px 180px 1fr auto;gap:16px;align-items:center;padding:16px 8px;border-bottom:1px solid var(--line);transition:background .25s}
+.rank:hover{background:rgba(156,26,18,.035)}
+.rank .rno{font-family:var(--num);font-size:30px;font-weight:800;color:var(--crimson);line-height:1}
+.rank .rn{font-size:16px;font-weight:800;letter-spacing:.02em}
+.rank .rd{font-size:13.2px;line-height:1.62;color:var(--ink-soft)}
+.rank .rp{font-size:11.5px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:4px 10px;white-space:nowrap}
+@media(max-width:820px){.rank{grid-template-columns:40px 1fr;gap:6px 12px}.rank .rd{grid-column:2}.rank .rp{grid-column:2;justify-self:start;white-space:normal}}
+.priority{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:18px;font-size:13.5px;font-weight:700}
+.priority span{padding:5px 12px;border-radius:999px;background:rgba(156,26,18,.08);color:var(--crimson);font-size:12.5px}
+.priority span:last-child{background:rgba(28,14,11,.06);color:var(--muted)}
+.priority i{color:var(--gold);font-style:normal}
+
+/* ---------- calc ---------- */
+.calc{display:grid;grid-template-columns:1.1fr 1fr;gap:22px;padding:clamp(18px,2.2vw,28px);border-radius:18px;background:var(--ink);color:#f5ecda}
+.calc-fields{display:flex;flex-direction:column;gap:16px}
+.calc-field label{display:block;font-size:11.5px;letter-spacing:.12em;color:rgba(245,236,218,.55);margin-bottom:6px}
+.calc-field input{width:100%;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:10px;color:#fff6e4;font-family:var(--num);font-size:26px;font-weight:700;padding:8px 14px;outline:none;transition:border-color .2s,background .2s}
+.calc-field input:focus{border-color:var(--gold);background:rgba(255,255,255,.11)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chips > span{font-size:11.5px;letter-spacing:.12em;color:rgba(245,236,218,.55);margin-right:2px}
+.chip-btn{border:1px solid rgba(255,255,255,.18);background:transparent;color:rgba(245,236,218,.8);font-size:12.5px;padding:6px 12px;border-radius:999px;cursor:pointer;transition:.22s;font-family:var(--num);letter-spacing:.04em}
+.chip-btn:hover{border-color:var(--gold);color:var(--gold-soft)}
+.chip-btn.on{background:var(--crimson);border-color:var(--crimson);color:#fff6e6;font-weight:700}
+.calc-out{display:flex;flex-direction:column;justify-content:center;gap:6px;border-left:1px solid rgba(255,255,255,.12);padding-left:22px}
+.calc-exp{font-family:var(--num);font-size:clamp(20px,2.3vw,28px);font-weight:700;letter-spacing:.03em;color:rgba(245,236,218,.72)}
+.calc-num{display:flex;align-items:baseline;gap:8px}
+.calc-num b{font-family:var(--num);font-size:clamp(50px,6.4vw,82px);line-height:1;font-weight:800;color:var(--gold-soft);letter-spacing:.01em}
+.calc-num span{font-size:14px;color:rgba(245,236,218,.6)}
+.calc-verdict{font-size:13.5px;line-height:1.6;color:rgba(245,236,218,.85);padding-top:10px;border-top:1px solid rgba(255,255,255,.1)}
+.calc-verdict.ng{color:#f0b7a4}
+@media(max-width:820px){.calc{grid-template-columns:1fr}.calc-out{border-left:none;border-top:1px solid rgba(255,255,255,.12);padding-left:0;padding-top:18px}}
+
+/* ---------- health / redline ---------- */
+.deflist{display:flex;flex-direction:column}
+.defrow{display:grid;grid-template-columns:110px 1fr;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);font-size:13.6px;line-height:1.68}
+.defrow:last-child{border-bottom:none}
+.defrow dt{font-weight:800;color:var(--crimson);font-size:12.5px;letter-spacing:.06em;padding-top:2px}
+.defrow dd{margin:0;color:var(--ink-soft)}
+.redlines{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.redline{padding:22px 20px;border-radius:16px;border:1px solid var(--line);background:var(--card);transition:.35s;position:relative;overflow:hidden}
+.redline .rth{font-family:var(--num);font-size:clamp(32px,4vw,46px);font-weight:800;line-height:1;color:var(--crimson);letter-spacing:.01em}
+.redline h4{font-family:var(--serif);font-size:19px;font-weight:900;margin-top:10px;letter-spacing:.02em}
+.redline p{font-size:12.8px;line-height:1.65;color:var(--muted);margin-top:6px}
+.redline.active{border-color:var(--crimson);background:linear-gradient(160deg,rgba(156,26,18,.09),rgba(156,26,18,.02));box-shadow:0 0 0 3px rgba(156,26,18,.1),0 22px 40px -30px rgba(110,20,10,.6);transform:translateY(-3px)}
+.redline.active::after{content:"当前";position:absolute;top:14px;right:14px;font-size:10.5px;letter-spacing:.14em;background:var(--crimson);color:#fff6e6;padding:2px 8px;border-radius:999px}
+@media(max-width:800px){.redlines{grid-template-columns:1fr}}
+.sim{margin-top:22px;padding:20px 22px;border-radius:16px;background:rgba(28,14,11,.035);border:1px solid var(--line)}
+.sim-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.sim-head span{font-size:13px;color:var(--muted);letter-spacing:.04em}
+.sim-head b{font-family:var(--num);font-size:30px;color:var(--crimson);font-weight:800;line-height:1}
+.sim-head b small{font-family:var(--sans);font-size:12px;font-weight:600;color:var(--muted);margin-left:2px}
+.sim input[type=range]{width:100%;margin:16px 0 4px;accent-color:var(--crimson);height:22px;cursor:pointer}
+.sim-zones{display:flex;height:6px;border-radius:999px;overflow:hidden;gap:2px}
+.sim-zones i:nth-child(1){flex:20;background:#c9785f}
+.sim-zones i:nth-child(2){flex:10;background:#c9a25a}
+.sim-zones i:nth-child(3){flex:30;background:#4f7a53}
+.sim-status{margin-top:12px;font-size:14px;font-weight:700;color:var(--ink);line-height:1.6}
+.sim-status small{display:block;font-weight:400;font-size:12.5px;color:var(--muted);margin-top:2px}
+
+/* ---------- g30 ---------- */
+.g30-wrap{display:flex;flex-direction:column;gap:18px}
+.g30-row{display:flex;align-items:center;gap:16px}
+.g30-meta{width:160px;flex:0 0 160px}
+.g30-meta b{display:block;font-family:var(--num);font-size:20px;font-weight:800;letter-spacing:.03em}
+.g30-meta span{display:block;font-size:12px;color:var(--muted);line-height:1.4;margin-top:2px}
+.g30{display:grid;grid-template-columns:repeat(30,minmax(0,1fr));gap:3px;flex:1}
+.g30 i{aspect-ratio:1;border-radius:2.5px;background:#e8dcc4;display:block}
+.g30 i.sellout{background:var(--crimson)}
+.g30 i.short{background:repeating-linear-gradient(45deg,rgba(156,26,18,.22) 0 3px,transparent 3px 6px)}
+.g30-res{width:130px;flex:0 0 130px;text-align:right;font-size:13px;font-weight:800;line-height:1.3}
+.g30-res em{display:block;font-style:normal;font-size:11px;font-weight:600;color:var(--muted)}
+.g30-res.bad em{color:var(--crimson)}
+.g30-res.less{color:var(--crimson)}
+@media(max-width:760px){.g30-row{flex-wrap:wrap;gap:8px}.g30{flex:1 1 100%;order:2}.g30-meta{width:auto;flex:0 0 auto}.g30-res{width:auto;flex:0 0 auto;margin-left:auto;text-align:right}}
+.g30-legend{display:flex;gap:18px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin-top:2px}
+.g30-legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.g30-legend .l1{background:#e8dcc4}.g30-legend .l2{background:var(--crimson)}.g30-legend .l3{background:repeating-linear-gradient(45deg,rgba(156,26,18,.22) 0 3px,transparent 3px 6px),#e8dcc4}
+
+/* ---------- action3 ---------- */
+.act3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.act{padding:22px 20px;border-radius:16px;background:var(--card);border:1px solid var(--line);border-top:3px solid var(--crimson);display:flex;flex-direction:column}
+.act .aico{font-size:10px;letter-spacing:.18em;color:var(--muted);display:flex;align-items:center;gap:8px}
+.act .aico b{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--crimson);color:#fff6e6;font-family:var(--num);font-size:13px}
+.act h4{font-family:var(--serif);font-size:20px;font-weight:900;letter-spacing:.02em;margin-top:10px}
+.act p{font-size:13.2px;line-height:1.65;color:var(--ink-soft);margin-top:6px}
+.act .arow{display:flex;gap:8px;font-size:12px;line-height:1.55;margin-top:10px;color:var(--muted)}
+.act .arow b{color:var(--crimson);flex:0 0 34px;font-size:11.5px;letter-spacing:.05em;padding-top:1px}
+.act .arow.warn b{color:#a06a1e}
+@media(max-width:820px){.act3{grid-template-columns:1fr}}
+
+/* ---------- exemption ---------- */
+.exempt{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.ex-list{display:flex;flex-direction:column;gap:10px}
+.ex-item{display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border-radius:12px;background:var(--card);border:1px solid var(--line)}
+.ex-item b{font-size:14px;font-weight:800;flex:0 0 auto}
+.ex-item p{font-size:12.8px;line-height:1.62;color:var(--muted)}
+.ex-card{padding:20px 22px;border-radius:16px;background:linear-gradient(150deg,rgba(195,155,82,.14),rgba(195,155,82,.04));border:1px solid rgba(195,155,82,.35)}
+.ex-card h4{font-family:var(--serif);font-size:20px;font-weight:900;letter-spacing:.02em}
+.ex-facts{display:grid;grid-template-columns:1fr 1fr;gap:10px 18px;margin-top:12px}
+.ex-facts div{font-size:12.5px;line-height:1.55;color:var(--ink-soft)}
+.ex-facts b{display:block;font-size:11px;letter-spacing:.12em;color:#8a6a2e;margin-bottom:1px}
+@media(max-width:820px){.exempt{grid-template-columns:1fr}}
+
+/* ---------- faq ---------- */
+.faq{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;gap:14px;align-items:flex-start;padding:18px 0;font-size:16px;font-weight:800;letter-spacing:.01em;transition:color .2s}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:hover{color:var(--crimson)}
+.faq summary .q{flex:0 0 auto;font-family:var(--num);font-size:18px;color:var(--gold);font-weight:800;line-height:1.5}
+.faq summary .plus{margin-left:auto;flex:0 0 auto;width:22px;height:22px;position:relative;margin-top:3px}
+.faq summary .plus::before,.faq summary .plus::after{content:"";position:absolute;left:50%;top:50%;width:14px;height:1.6px;background:var(--crimson);transform:translate(-50%,-50%);transition:transform .3s}
+.faq summary .plus::after{transform:translate(-50%,-50%) rotate(90deg)}
+.faq[open] summary .plus::after{transform:translate(-50%,-50%) rotate(0deg)}
+.faq .ans{display:flex;gap:14px;padding:0 0 20px 38px;font-size:14px;line-height:1.8;color:var(--ink-soft)}
+.faq .ans .a{flex:0 0 auto;font-family:var(--num);font-size:18px;color:var(--crimson);font-weight:800;line-height:1.6}
+@media(max-width:640px){.faq .ans{padding-left:0;font-size:13.5px}}
+
+/* ---------- performance panels ---------- */
+.perf{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.perfcard{padding:clamp(20px,2.2vw,28px);border-radius:16px;background:var(--card);border:1px solid var(--line)}
+.perfcard .ph{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.perfcard .ph b{font-family:var(--num);font-size:13px;letter-spacing:.14em;color:var(--gold)}
+.perfcard .ph h4{font-family:var(--serif);font-size:clamp(19px,2.1vw,23px);font-weight:900;letter-spacing:.02em}
+.perfcard ul{margin-top:14px;display:flex;flex-direction:column;gap:9px}
+.perfcard li{display:flex;gap:10px;font-size:13.3px;line-height:1.62;color:var(--ink-soft)}
+.perfcard li::before{content:"";flex:0 0 auto;width:6px;height:6px;border-radius:50%;background:var(--crimson);margin-top:9px}
+.perfcard li b{color:var(--ink)}
+.modes4{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.modes4 span{font-size:12px;padding:4px 11px;border-radius:999px;background:rgba(28,14,11,.05);border:1px solid var(--line);color:var(--ink-soft)}
+@media(max-width:760px){.perf{grid-template-columns:1fr}}
+
+/* ---------- stay steps ---------- */
+.stay{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;align-items:stretch;position:relative}
+.stay-item{position:relative;padding:22px 22px 22px 0}
+.stay-item + .stay-item{padding-left:26px}
+.stay-item + .stay-item::before{content:"→";position:absolute;left:-6px;top:24px;color:var(--gold);font-family:var(--num);font-size:20px}
+.stay-no{font-family:var(--num);font-size:13px;letter-spacing:.16em;color:var(--crimson);font-weight:800}
+.stay-item h4{font-family:var(--serif);font-size:21px;font-weight:900;margin-top:6px;letter-spacing:.02em}
+.stay-item p{font-size:13.2px;line-height:1.65;color:var(--ink-soft);margin-top:6px}
+@media(max-width:820px){.stay{grid-template-columns:1fr}.stay-item{padding:16px 0!important;border-bottom:1px solid var(--line)}.stay-item + .stay-item::before{display:none}}
+
+/* ---------- compliance ---------- */
+.comp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.comp-card{padding:22px 20px;border-radius:16px;background:var(--card);border:1px solid var(--line);position:relative}
+.comp-card h4{font-family:var(--serif);font-size:19px;font-weight:900;letter-spacing:.02em;padding-right:56px}
+.comp-card p{font-size:13px;line-height:1.65;color:var(--muted);margin-top:8px}
+.comp-card .stamp{position:absolute;top:16px;right:16px;font-size:10.5px;letter-spacing:.1em;color:var(--crimson);border:1.5px solid rgba(156,26,18,.55);border-radius:5px;padding:3px 6px;transform:rotate(6deg);font-weight:800;background:rgba(156,26,18,.05)}
+@media(max-width:820px){.comp{grid-template-columns:1fr}}
+
+/* ---------- dark chapter (06) ---------- */
+.dark{position:relative;color:#f3e9d7;background:radial-gradient(90% 70% at 92% 4%,rgba(190,44,30,.28),transparent 60%),linear-gradient(175deg,#1a0a08 0%,#24100c 55%,#140706 100%);}
+.dark .chapter{border-top-color:rgba(247,238,221,.4)}
+.dark .ch-num{color:var(--gold-soft)}
+.dark .ch-kicker{color:rgba(243,233,215,.45)}
+.dark .ch-sub{color:rgba(243,233,215,.5)}
+.dark .subhead h3{color:#f8efdc}
+.dark .tag{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.14);color:rgba(243,233,215,.6)}
+.checks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.ckcol{padding:22px 20px;border-radius:16px;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.11)}
+.ckcol h4{display:flex;align-items:baseline;gap:10px;font-family:var(--serif);font-size:24px;font-weight:900;letter-spacing:.03em}
+.ckcol h4 em{font-style:normal;font-family:var(--num);font-size:12px;letter-spacing:.18em;color:var(--gold);font-weight:700}
+.ckcol .ck-sub{font-size:12.5px;color:rgba(243,233,215,.5);letter-spacing:.1em;margin:4px 0 16px}
+.check{display:flex;gap:11px;align-items:flex-start;padding:9px 0;cursor:pointer;font-size:14px;line-height:1.6;position:relative}
+.check input{position:absolute;opacity:0;width:0;height:0}
+.check .box{flex:0 0 auto;width:19px;height:19px;border:1.5px solid rgba(243,233,215,.35);border-radius:5px;margin-top:3px;display:grid;place-items:center;transition:.25s}
+.check .box::after{content:"";width:9px;height:5px;border-left:2px solid #1c0e0b;border-bottom:2px solid #1c0e0b;transform:rotate(-45deg) scale(0);transition:transform .22s;margin-top:-2px}
+.check input:checked + .box{background:var(--gold);border-color:var(--gold)}
+.check input:checked + .box::after{transform:rotate(-45deg) scale(1)}
+.check .txt{transition:.25s;color:rgba(243,233,215,.9)}
+.check input:checked ~ .txt{color:rgba(243,233,215,.4);text-decoration:line-through;text-decoration-color:rgba(195,155,82,.6)}
+.check:hover .box{border-color:var(--gold)}
+.ck-bar-wrap{display:flex;align-items:center;gap:16px;margin-bottom:20px;flex-wrap:wrap}
+.ck-bar-wrap span{font-size:12.5px;letter-spacing:.12em;color:rgba(243,233,215,.55)}
+.ck-bar{flex:1;min-width:160px;height:6px;border-radius:999px;background:rgba(255,255,255,.12);overflow:hidden}
+.ck-bar i{display:block;height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,var(--crimson),var(--gold));transition:width .5s cubic-bezier(.2,.8,.2,1)}
+.ck-bar-wrap b{font-family:var(--num);font-size:24px;font-weight:800;color:var(--gold-soft);line-height:1}
+.ck-bar-wrap b small{font-size:.55em;color:rgba(243,233,215,.5);font-weight:600}
+.ck-reset{background:transparent;border:1px solid rgba(243,233,215,.22);color:rgba(243,233,215,.65);font-size:12px;padding:5px 12px;border-radius:999px;cursor:pointer;transition:.25s}
+.ck-reset:hover{border-color:var(--gold);color:var(--gold-soft)}
+@media(max-width:860px){.checks{grid-template-columns:1fr}}
+
+/* ---------- big three numbers ---------- */
+.numbers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:clamp(26px,3.4vw,40px)}
+.numcard{padding:24px 22px;border-radius:16px;border:1px solid rgba(243,233,215,.14);background:linear-gradient(160deg,rgba(255,255,255,.06),rgba(255,255,255,.015));text-align:left}
+.numcard b{display:block;font-family:var(--num);font-size:clamp(38px,5vw,64px);line-height:1;font-weight:800;color:var(--gold-soft);letter-spacing:.01em}
+.numcard span{display:block;font-size:12.5px;letter-spacing:.14em;color:rgba(243,233,215,.55);margin-top:10px}
+@media(max-width:760px){.numbers{grid-template-columns:1fr}}
+
+/* ---------- closing ---------- */
+.closing{position:relative;overflow:hidden;text-align:center;padding:clamp(70px,10vw,130px) 0;color:#f6ecda;background:radial-gradient(70% 90% at 50% 100%,rgba(176,36,24,.4),transparent 65%),linear-gradient(180deg,#170908,#120606)}
+.closing h2{font-family:var(--serif);font-weight:900;font-size:clamp(28px,5vw,64px);line-height:1.34;letter-spacing:.04em;max-width:900px;margin:0 auto}
+.closing h2 em{font-style:normal;color:var(--gold-soft)}
+.closing .thanks{font-size:clamp(13px,1.4vw,16px);letter-spacing:.3em;color:rgba(243,233,215,.5);margin-top:clamp(24px,3.4vw,40px)}
+.tstrip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;max-width:820px;margin:clamp(36px,5vw,60px) auto 0;background:rgba(243,233,215,.14);border-radius:14px;overflow:hidden;border:1px solid rgba(243,233,215,.14)}
+.tstrip div{padding:16px 10px;background:#170908}
+.tstrip b{display:block;font-family:var(--num);font-size:24px;font-weight:800;color:var(--gold-soft);letter-spacing:.04em;line-height:1}
+.tstrip span{display:block;font-size:11.5px;letter-spacing:.08em;color:rgba(243,233,215,.55);margin-top:6px}
+@media(max-width:600px){.tstrip{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.foot{padding:26px 0;border-top:1px solid rgba(243,233,215,.1);background:#120606;color:rgba(243,233,215,.35);font-size:11.5px;letter-spacing:.06em;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.foot span{color:rgba(243,233,215,.5)}
+
+/* ---------- misc ---------- */
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation-duration:.001ms !important;transition-duration:.001ms !important}
+  .reveal,.stagger>*{opacity:1 !important;transform:none !important}
+  .hero-anim{opacity:1 !important}
+  .dbar-fill{width:var(--w) !important}
+  .coef-span{opacity:1 !important;transform:none !important}
+  .wipe .bar i{height:var(--h) !important}
+}
+</style>
+<noscript><style>.reveal,.stagger>*{opacity:1 !important;transform:none !important}.check .box::after{display:none}</style></noscript>
 </head>
-<body class="front">
-  <!-- 提示条 -->
-  <div id="toast" class="toast"></div>
+<body>
+<div id="progress"></div>
 
-  <!-- 加载遮罩：判定登录态期间盖住，避免闪现登录页 -->
-  <div id="boot-splash" class="boot-splash">
-    <div class="boot-inner"><span class="boot-text">TREND BANK</span></div>
+<aside class="sidebar" id="sidebar" aria-label="章节导航">
+  <a class="sb-brand" href="#top"><span class="bdot"></span><span>2027 春节海外备货<br /><em>作战指南</em></span></a>
+  <div class="sb-kicker">Contents · 目录</div>
+  <nav class="sb-nav">
+    <a href="#ch01"><span class="sb-num">01</span><span>趋势判断</span></a>
+    <a href="#ch02"><span class="sb-num">02</span><span>备货节奏</span></a>
+    <a href="#ch03"><span class="sb-num">03</span><span>备货量测算</span></a>
+    <a href="#ch04"><span class="sb-num">04</span><span>防售罄手册</span></a>
+    <a href="#ch05"><span class="sb-num">05</span><span>履约与运营</span></a>
+    <a href="#ch06"><span class="sb-num">06</span><span>行动清单</span></a>
+  </nav>
+  <div class="sb-foot">
+    <div class="sb-prog-top"><span>阅读进度</span><b id="sbPct">0%</b></div>
+    <div class="sb-prog"><i id="sbFill"></i></div>
+    <a class="sb-top" href="#top">↑ 回到封面</a>
   </div>
+</aside>
+<div class="sb-backdrop" id="sbBackdrop"></div>
 
-  <!-- ================= 登录页 ================= -->
-  <section id="login-view" class="auth-wrap hidden">
-    <div class="auth-card">
-      <div class="brand">
-        <div class="trademark-avatar" aria-label="TREND BANK 商标">
-          <svg viewBox="0 0 120 120" width="92" height="92" role="img" aria-label="TREND BANK">
-            <circle cx="60" cy="60" r="58" fill="#ffffff"/>
-            <circle cx="60" cy="60" r="57.5" fill="none" stroke="#e2ddd4" stroke-width="1"/>
-            <text x="60" y="62" text-anchor="middle" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="30" letter-spacing="3" fill="#2c2c2c">TB</text>
-            <text x="60" y="92" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="8" letter-spacing="4" fill="#9c8b74">TREND&nbsp;BANK</text>
-          </svg>
-        </div>
-        <div class="logo-mark" aria-label="TREND BANK"><span class="logo-dot"></span><span class="logo-word">TB</span></div>
-        <h1 id="site-title"></h1>
-        <p class="subtitle"></p>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <button class="sb-toggle" id="sbToggle" type="button" aria-label="打开章节导航" aria-controls="sidebar" aria-expanded="false"><span></span><span></span><span></span></button>
+    <div class="brand"><span class="bdot"></span>2027 春节备货</div>
+    <div class="navcur" id="navcur">01 趋势判断</div>
+  </div>
+</header>
+
+<header class="hero" id="top">
+  <div class="hero-glow"></div>
+  <div class="hero-year" aria-hidden="true">2027</div>
+  <div class="hero-stamp" aria-hidden="true">春节<br />备货</div>
+  <div class="wrap hero-inner">
+    <p class="hero-tag hero-anim" style="animation-delay:.05s">半托管 · 本地仓模式 · 卖家培训</p>
+    <h1 class="hero-title">
+      <span class="l1 hero-anim" style="animation-delay:.16s">春节海外备货</span>
+      <span class="l2 hero-anim" style="animation-delay:.3s">作战指南</span>
+    </h1>
+    <div class="hero-rule hero-anim" style="animation-delay:.46s"></div>
+    <p class="hero-sub hero-anim" style="animation-delay:.52s">提前锁货 · 守住售罄红线 · 春节不断链</p>
+    <p class="hero-meta hero-anim" style="animation-delay:.6s">2027 春节 · 除夕 2 月 5 日｜培训时间：2026 年 12 月</p>
+    <div class="hero-stats hero-anim" style="animation-delay:.7s">
+      <div class="hero-stat">
+        <b>+140<small>%</small></b>
+        <span>2–3 月日均销</span>
       </div>
-      <form id="login-form" class="auth-form">
-        <h2 class="form-title" id="auth-title">访客登录</h2>
-        <label>邮箱</label>
-        <input type="email" id="auth-email" placeholder="请输入邮箱" autocomplete="email" required>
-        <label>密码</label>
-        <input type="password" id="auth-pass" placeholder="请输入密码" autocomplete="current-password" required>
-        <button type="submit" class="btn-primary" id="auth-submit">进入网站</button>
-        <div id="auth-confirm" class="auth-confirm hidden">
-          <svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true"><path fill="#d4a017" d="M24 4a20 20 0 1 0 0 40 20 20 0 0 0 0-40zm9 15-10 8-10-8 0-2 10 8 10-8 0 2zm-19 13-6 2 2-6zm20 0 4-4-2 6z" opacity=".9"/></svg>
-          <div class="auth-confirm-title">注册成功，请到邮箱完成确认</div>
-          <div class="auth-confirm-step">1. 打开你注册时填写的邮箱（<b id="auth-confirm-email">--</b>）</div>
-          <div class="auth-confirm-step">2. 找到我们发送的「确认邮件」，点击邮件中的<b>确认链接</b></div>
-          <div class="auth-confirm-step">3. 确认成功后返回本站登录即可进入</div>
-          <div class="auth-confirm-tip">没收到邮件？请检查<b>垃圾邮件 / 其他</b>分栏，或点击下方重新发送。</div>
-          <div class="auth-confirm-actions">
-            <button type="button" class="btn-ghost" id="auth-resend">重新发送确认邮件</button>
+      <div class="hero-stat">
+        <b>≥30<small>天</small></b>
+        <span>除夕前可售天数</span>
+      </div>
+      <div class="hero-stat">
+        <b>&gt;70</b>
+        <span>售罄健康分目标</span>
+      </div>
+    </div>
+  </div>
+  <a class="scroll-cue" href="#toc" aria-label="向下阅读">向下阅读<i></i></a>
+</header>
+
+<main>
+<section class="block" id="toc" style="padding-top:clamp(46px,6vw,76px)">
+  <div class="wrap">
+    <div class="toc-head reveal">
+      <div>
+        <div class="toc-en">CONTENTS</div>
+        <h2 class="toc-title">目录</h2>
+      </div>
+      <p style="font-size:13px;color:var(--muted);letter-spacing:.06em">六个章节 · 从判断到落地 · 建议按顺序阅读</p>
+    </div>
+    <div class="toc stagger">
+      <a class="toc-item" href="#ch01">
+        <span class="toc-num">01</span>
+        <span class="toc-title2">趋势判断</span>
+        <span class="toc-desc">为什么现在就要动手：需求 + 售罄代价</span>
+        <span class="toc-arrow">→</span>
+      </a>
+      <a class="toc-item" href="#ch02">
+        <span class="toc-num">02</span>
+        <span class="toc-title2">备货节奏</span>
+        <span class="toc-desc">时间倒推表与四个春节断点</span>
+        <span class="toc-arrow">→</span>
+      </a>
+      <a class="toc-item" href="#ch03">
+        <span class="toc-num">03</span>
+        <span class="toc-title2">备货量测算</span>
+        <span class="toc-desc">两套公式、上浮系数与分级备货</span>
+        <span class="toc-arrow">→</span>
+      </a>
+      <a class="toc-item" href="#ch04">
+        <span class="toc-num">04</span>
+        <span class="toc-title2">防售罄手册</span>
+        <span class="toc-desc">售罄健康分与三个救命动作</span>
+        <span class="toc-arrow">→</span>
+      </a>
+      <a class="toc-item" href="#ch05">
+        <span class="toc-num">05</span>
+        <span class="toc-title2">履约与运营</span>
+        <span class="toc-desc">头程尾程、春节打烊与合规自查</span>
+        <span class="toc-arrow">→</span>
+      </a>
+      <a class="toc-item" href="#ch06">
+        <span class="toc-num">06</span>
+        <span class="toc-title2">行动清单</span>
+        <span class="toc-desc">今天、本周、1 月各做什么</span>
+        <span class="toc-arrow">→</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="ch01">
+  <div class="wrap">
+    <div class="chapter reveal">
+      <div class="ch-num">01</div>
+      <div>
+        <div class="ch-kicker">第 01 章 / TREND</div>
+        <h2 class="ch-title">趋势判断</h2>
+        <p class="ch-sub">为什么现在就要动手：需求 + 售罄代价</p>
+      </div>
+    </div>
+
+    <div class="sub reveal">
+      <div class="subhead">
+        <h3>2027 春节销售预估趋势：先探底，再一路走高</h3>
+        <span class="tag">销量指数（相对值）· 周度</span>
+      </div>
+      <div class="panel">
+        <div class="chart-wrap" id="chartWrap">
+          <svg id="trendChart" viewBox="0 0 1000 420" role="img" aria-label="2027 春节销量指数趋势折线图"></svg>
+          <div class="chart-tip" id="chartTip"></div>
+        </div>
+        <div class="events">
+          <div class="evcard">
+            <span>小年</span><b>1/29</b>
+            <p>节前最后一波小高峰</p>
+          </div>
+          <div class="evcard">
+            <span>除夕</span><b>2/5</b>
+            <p>春节假期，销量回落</p>
+          </div>
+          <div class="evcard">
+            <span>正月初七</span><b>2/12</b>
+            <p>假期末尾，低位运行</p>
+          </div>
+          <div class="evcard">
+            <span>元宵</span><b>2/20</b>
+            <p>节后复工，需求重新抬头</p>
           </div>
         </div>
-        <div class="auth-links">
-          <a href="#" id="auth-toggle-link" class="hidden">没有账号？注册一个</a>
-        </div>
-      </form>
-    </div>
-  </section>
-
-  <!-- ================= 画廊 ================= -->
-  <section id="gallery-view" class="gallery-view hidden">
-    <header class="topbar">
-      <div class="topbar-inner">
-        <div class="brand-sm"><span class="logo-mark logo-sm" aria-label="TREND BANK"><span class="logo-dot"></span><span class="logo-word">TB</span></span> <span id="top-title"></span></div>
-        <nav class="top-tabs is-booting">
-          <a href="rank.html" class="tab-link">趋势上升榜</a>
-          <a href="plus.html" class="tab-link">大码专区</a>
-          <a href="marketing.html" class="tab-link" data-viewtab="marketing">营销日历</a>
-          <a href="index.html" class="tab-link active">视觉专区</a>
-          <a href="trends.html" class="tab-link">趋势专区</a>
-          <a href="trends.html#recruit" class="tab-link">招品回品</a>
-          <a href="trends.html#bestseller" class="tab-link">BESTSELLER</a>
-          <a href="fav.html" class="tab-link">我的收藏</a>
-          <button type="button" id="notice-tab" class="tab-link notice-tab">公告<span id="notice-badge" class="notice-badge hidden">0</span></button>
-        </nav>
-        <div class="topbar-actions">
-          <button id="login-btn" class="btn-ghost hidden">登录</button>
-          <button id="changepwd-btn" class="btn-ghost hidden">修改密码</button>
-          <button id="logout-btn" class="btn-ghost hidden">退出</button>
-        </div>
+        <p class="hint"><b>12 月网一后进入销量波谷期。</b>12/22 前后为全年低点——锁舱位、定备货量的窗口；1 月销量恢复，春夏加速起量，1 月起逐周抬升，2 月下旬冲至高位并延续到 3 月。</p>
+        <div class="verdict">波谷的 12 月，正是海运最便宜、也最来得及的窗口；等曲线抬头再发货，就只能走空运。</div>
       </div>
-  </header>
+    </div>
 
-    <div class="gallery-layout">
-      <!-- ===== 左侧：类目菜单栏 ===== -->
-      <aside id="sidebar" class="sidebar">
-        <div class="side-head">服装类目</div>
-        <nav id="cat-menu" class="cat-menu"></nav>
-      </aside>
-
-      <!-- ===== 右侧：渠道/风格/元素 标签筛选（吸顶）+ 图片网格 ===== -->
-      <main class="grid-wrap">
-        <div id="tag-filter" class="tag-filter">
-          <div class="tf-trigger">
-            <span class="tf-t">筛选</span>
-            <span class="tf-s" id="tf-summary">类目·渠道·风格·元素</span>
-            <span class="tf-arrow">▾</span>
+    <div class="sub reveal">
+      <div class="subhead">
+        <h3>节日节点密集带来生意连续爆发</h3>
+        <span class="tag">2027 美国当地时间</span>
+      </div>
+      <div class="panel">
+        <div class="months">
+          <div class="month">
+            <div class="m-label">1月</div>
+            <span class="chip re"><small>1/1</small>元旦</span>
+            <span class="chip re"><small>1/18</small>MLK 纪念日</span>
           </div>
-          <div class="tf-body">
-            <div class="tf-groups" id="tf-groups"></div>
+          <div class="month">
+            <div class="m-label">2月</div>
+            <span class="chip p1"><small>2/14</small>超级碗</span>
+            <span class="chip p1"><small>2/14</small>情人节</span>
+            <span class="chip re"><small>2/15</small>总统日</span>
+          </div>
+          <div class="month">
+            <div class="m-label">3月</div>
+            <span class="chip re"><small>3/17</small>圣帕特里克节</span>
+            <span class="chip p1"><small>3/28</small>复活节</span>
+          </div>
+          <div class="month">
+            <div class="m-label">4月</div>
+            <span class="chip special">淡季窗口<br />清尾货 / 补货</span>
+          </div>
+          <div class="month">
+            <div class="m-label">5月</div>
+            <span class="chip p1"><small>5/9</small>母亲节</span>
+            <span class="chip re"><small>5/31</small>阵亡将士日</span>
+          </div>
+          <div class="month">
+            <div class="m-label">6月</div>
+            <span class="chip re"><small>6/20</small>父亲节</span>
+          </div>
+          <div class="month">
+            <div class="m-label">7月</div>
+            <span class="chip re"><small>7/4</small>独立日</span>
+            <span class="chip p1"><small>7/15</small>返校季启动</span>
+          </div>
+          <div class="month">
+            <div class="m-label">8月</div>
+            <span class="chip p1special">返校季高峰</span>
+          </div>
+          <div class="month">
+            <div class="m-label">9月</div>
+            <span class="chip re"><small>9/6</small>劳动节</span>
+          </div>
+          <div class="month">
+            <div class="m-label">10月</div>
+            <span class="chip p1"><small>10/31</small>万圣节</span>
+          </div>
+          <div class="month">
+            <div class="m-label">11月</div>
+            <span class="chip p1"><small>11/11</small>退伍军人节</span>
+            <span class="chip p1"><small>11/25</small>感恩节</span>
+            <span class="chip p1"><small>11/26</small>黑五</span>
+            <span class="chip p1"><small>11/29</small>网一</span>
+          </div>
+          <div class="month">
+            <div class="m-label">12月</div>
+            <span class="chip p1"><small>12/25</small>圣诞</span>
+            <span class="chip re"><small>12/31</small>跨年</span>
           </div>
         </div>
-        <p id="empty-tip" class="empty-tip hidden">该分类暂无可浏览的图片。</p>
-        <div id="grid" class="grid"></div>
-      </main>
-    </div>
-  </section>
-
-  <!-- ================= 公告弹窗：未读 + 历史记录 ================= -->
-  <div id="notice-modal" class="modal hidden">
-    <div class="notice-dialog">
-      <div class="notice-dialog-head">
-        <div class="notice-tabs">
-          <button type="button" class="notice-tab-btn active" data-ntab="unread">未读公告</button>
-          <button type="button" class="notice-tab-btn" data-ntab="history">公告记录</button>
+        <div class="legend" style="margin-top:16px">
+          <span><i class="sea"></i>深红 = P1 重点大促（优先锁货 / 报名）</span>
+          <span><i style="background:rgba(255,253,248,.9);border:1px solid var(--line)"></i>浅色 = 常规节点</span>
         </div>
-        <div class="notice-head-actions">
-          <span id="notice-unread-count" class="hint-inline"></span>
-          <button type="button" class="notice-close" id="notice-close">×</button>
-        </div>
-      </div>
-      <div id="notice-modal-body" class="notice-modal-body"></div>
-    </div>
-  </div>
-
-  <!-- ============ 公告放大阅读层（点击查看全文） ============ -->
-  <div id="notice-reader" class="modal hidden">
-    <div class="notice-reader-dialog">
-      <button type="button" class="notice-close" id="notice-reader-close">×</button>
-      <h3 id="notice-reader-title" class="notice-reader-title"></h3>
-      <div id="notice-reader-meta" class="notice-reader-meta"></div>
-      <div id="notice-reader-body" class="notice-reader-body"></div>
-    </div>
-  </div>
-
-  <!-- ================= 修改密码弹窗 ================= -->
-  <div id="pwd-modal" class="modal hidden">
-    <div class="pwd-box">
-      <div class="dialog-head">
-        <span class="dialog-title">修改密码</span>
-        <button type="button" class="modal-close" id="pwd-close">×</button>
-      </div>
-      <div class="dialog-body">
-        <label>旧密码</label>
-        <input type="password" id="pwd-old" placeholder="请输入当前密码" autocomplete="current-password" required>
-        <label>新密码</label>
-        <input type="password" id="pwd-new" placeholder="请输入新密码（至少6位）" autocomplete="new-password" required>
-        <label>确认新密码</label>
-        <input type="password" id="pwd-new2" placeholder="请再次输入新密码" autocomplete="new-password" required>
-        <div class="dialog-actions">
-          <button type="button" class="btn-ghost" id="pwd-cancel">取消</button>
-          <button type="button" class="btn-primary" id="pwd-submit">确认修改</button>
+        <p class="hint" style="margin-top:2px">按节点倒推：大促前 45 天完成选品报名、前 30 天敲定备货量、前 14 天全部发出在途或到仓；错过海运节点，返单只能走空运。</p>
+        <div class="trow">
+          <div class="tcard">
+            <span class="tno">T-45</span>
+            <div><h4>选品报名</h4><p>核对可报名类目与 SKU，锁定活动坑位</p></div>
+          </div>
+          <div class="tcard">
+            <span class="tno">T-30</span>
+            <div><h4>定备货量</h4><p>按 58 天公式定采购量，同时锁海运舱位</p></div>
+          </div>
+          <div class="tcard">
+            <span class="tno">T-14</span>
+            <div><h4>在途 / 到仓</h4><p>全部发出在途，确认到仓时效与上架排期</p></div>
+          </div>
         </div>
       </div>
     </div>
-  </div>
 
-  <!-- ================= 灯箱 ================= -->
-  <div id="lightbox" class="lightbox hidden">
-    <button class="lb-close" id="lb-close">×</button>
-    <button class="lb-nav lb-prev" id="lb-prev">‹</button>
-    <img id="lb-img" src="" alt="" draggable="false" ondragstart="return false;">
-    <button class="lb-nav lb-next" id="lb-next">›</button>
-    <div id="lb-caption" class="lb-caption"></div>
-    <a id="lb-open-link" class="lb-open-link hidden" href="#" target="_blank" rel="noopener noreferrer">🔗 打开链接</a>
-  </div>
+    <div class="sub reveal">
+      <div class="subhead">
+        <h3>春节：一年里最陡的一次需求增长</h3>
+        <span class="tag">需求端 · 参考历史数据</span>
+      </div>
+      <div class="panel">
+        <div class="dbars">
+          <div class="dbar-row">
+            <div class="dbar-label">除夕至初八<small>销量周环比</small></div>
+            <div class="dbar-track"><div class="dbar-fill" style="--w:53.7%"></div></div>
+            <div class="dbar-val">+110<small>%</small></div>
+          </div>
+          <div class="dbar-row">
+            <div class="dbar-label">2–3 月日均销<small>对比 1 月初</small></div>
+            <div class="dbar-track"><div class="dbar-fill" style="--w:68.3%"></div></div>
+            <div class="dbar-val">+140<small>%</small></div>
+          </div>
+          <div class="dbar-row">
+            <div class="dbar-label">春夏款<small>销量增幅</small></div>
+            <div class="dbar-track"><div class="dbar-fill" style="--w:100%"></div></div>
+            <div class="dbar-val">+205<small>%</small></div>
+          </div>
+        </div>
+        <div class="split-callout">
+          <div class="sc-col"><b>需求端 · 参考历史数据</b>春节是全年需求最陡的一次抬升：除夕至初八周环比 +110%，2–3 月日均销较 1 月初 +140%，春夏款销量增幅 +205%。</div>
+          <div class="sc-big">45<small>天产能空窗</small></div>
+          <div class="sc-col"><b>供给端 · 工厂节奏</b>工厂多在元宵（2/20）后复工，约 45 天产能空窗——需求上涨的这段时间，你的货已经在海上。</div>
+        </div>
+      </div>
+    </div>
 
-<!-- ================= 免责协议（首次访问确认 + 底部随时可查看） ================= -->
-  <div id="legal-overlay" class="legal-overlay">
-    <div class="legal-dialog">
-      <div class="legal-head">
-        <h2 class="legal-title">TREND BANK 网站服务与用户协议</h2>
-        <button type="button" class="legal-close hidden" id="legal-close" title="关闭">×</button>
+    <div class="sub reveal">
+      <div class="subhead">
+        <h3>售罄的代价：不是少卖，是雪崩</h3>
+        <span class="tag">假设 A = 12 月最后一周日均销</span>
       </div>
-      <div class="legal-tabs">
-        <button type="button" class="legal-tab active" data-ltab="disclaimer">免责声明</button>
-        <button type="button" class="legal-tab" data-ltab="terms">用户协议</button>
-        <button type="button" class="legal-tab" data-ltab="privacy">隐私与版权</button>
-      </div>
-      <div class="legal-body">
-        <div class="legal-panel active" data-lpanel="disclaimer">
-          <h3>免责声明</h3>
-          <h4>一、平台与适用范围</h4>
-          <p>本声明适用于「TREND BANK 」（运营域名 newtrend.top，含视觉专区、趋势专区及招品回品等栏目，以下统称"本站"）。凡访问或使用本站，即视为您已阅读并同意本免责声明的全部内容。</p>
-          <h4>二、内容的性质与用途</h4>
-          <p>1. 本站展示的图片、款式、数据与信息，均用于服装行业的趋势学习、设计参考与行业交流，不构成任何形式的商业推荐、广告要约、投资建议或承诺，亦不构成任何交易或合作依据。</p>
-          <p>2. 本站内容仅供参考，您应结合自身情况及专业判断独立作出决定。</p>
-          <h4>三、信息的准确性与时效性</h4>
-          <p>本站内容可能因技术、网络、时间差等原因存在延迟、不完整或偏差；部分信息来源于第三方、公开渠道或用户自行提供，本站不对其准确性、完整性、时效性及适用性作出任何明示或默示保证，亦不就其使用后果承担责任。</p>
-          <h4>四、用户行为的责任</h4>
-          <p>1. 您基于本站内容作出的任何判断、决策、交易或其它行为，均由您自行承担相应风险与责任。</p>
-          <p>2. 您在访问、浏览、上传、提交或使用本站过程中产生的行为及其后果，由您自行负责。</p>
-          <h4>五、免责范围</h4>
-          <p>1. 在法律允许的最大范围内，本站不提供任何形式的担保（明示或默示），包括但不限于适销性、特定用途适用性、不侵权或数据安全的担保。</p>
-          <p>2. 对于因使用或无法使用本站、内容错误或遗漏、数据丢失、第三方服务中断等所导致的直接、间接、偶然或后果性损失，本站不承担责任。</p>
-          <h4>六、不可抗力</h4>
-          <p>因不可抗力（包括但不限于自然灾害、网络或电力故障、第三方平台或服务中断、政策调整等）导致的内容丢失、功能中断或无法访问，本站不承担责任，但将尽合理努力恢复。</p>
-          <h4>七、声明的效力与变更</h4>
-          <p>本免责声明是《用户协议》的组成部分，若与《用户协议》不一致，以对您有利且不违背法律法规的解释为准。本站有权根据运营需要适时更新本声明，更新后于页面公布之日起生效。</p>
+      <div class="panel">
+        <div class="wipe-grid stagger">
+          <div class="wipe">
+            <div class="rate">售罄率<b>0%</b></div>
+            <div class="val">132<small>%</small></div>
+            <div class="fml">A × 132%</div>
+            <div class="bar"><i style="--h:84%"></i></div>
+          </div>
+          <div class="wipe">
+            <div class="rate">售罄率<b>10%</b></div>
+            <div class="val">118<small>%</small></div>
+            <div class="fml">A × 132% ×（1−10%）</div>
+            <div class="bar"><i style="--h:56%"></i></div>
+          </div>
+          <div class="wipe">
+            <div class="rate">售罄率<b>20%</b></div>
+            <div class="val">105<small>%</small></div>
+            <div class="fml">A × 132% ×（1−20%）</div>
+            <div class="bar"><i style="--h:30%"></i></div>
+          </div>
+          <div class="wipe warn">
+            <div class="rate">售罄率<b>25%</b></div>
+            <div class="val">99<small>%</small></div>
+            <div class="fml">A × 132% ×（1−25%）</div>
+            <div class="bar"><i style="--h:18%"></i></div>
+          </div>
         </div>
-        <div class="legal-panel" data-lpanel="terms">
-          <h3>用户协议</h3>
-          <h4>一、协议的接受</h4>
-          <p>您在使用本站前，应完整阅读并理解本协议；一旦访问或使用本站（包括浏览、注册、登录、上传、提交内容等行为），即视为您已接受本协议全部条款。如您不同意，请停止使用本站。</p>
-          <h4>二、平台与运营主体</h4>
-          <p>本站由「TREND BANK 」（运营域名 newtrend.top）提供运营与服务。本协议构成您与本站之间就使用本站所达成的约定。</p>
-          <h4>三、服务内容与性质</h4>
-          <p>1. 本站提供服装趋势、图片图鉴、标签检索、招品回品等信息服务（以下简称"服务"）。</p>
-          <p>2. 本站有权根据运营需要调整、更新或终止部分或全部功能，并尽合理努力提前提示。</p>
-          <h4>四、账号注册与安全</h4>
-          <p>1. 您应使用真实的、合法的信息注册/登录账号，并对账号下的全部行为负责。</p>
-          <p>2. 请妥善保管账号与登录信息；因账号泄露、被盗、滥用或违规操作造成的损失，由您自行承担。发现异常应及时通知本站。</p>
-          <h4>五、用户行为规范</h4>
-          <p>1. 您承诺以合法、正当、合规的方式使用本站，不从事任何违反法律法规或侵害他人合法权益的活动。</p>
-          <p>2. 未经授权，您不得擅自抓取、复制、篡改、反向工程、破解、恶意爬取或批量下载本站内容，亦不得将本站用于传播违法、侵权、有害信息。</p>
-          <p>3. 您上传、提交或发布的内容，不得含有违法、侵权、诽谤、色情、暴力或违反公序良俗的信息。</p>
-          <h4>六、知识产权与内容授权</h4>
-          <p>1. 本站界面、程序、文字、图片及其它内容的权利归相应权利人所有，受著作权等法律保护。</p>
-          <p>2. 您向本站上传、提交的内容，视为您已获得相关授权，并同意本站在提供服务所需的范围内使用、存储与展示。</p>
-          <h4>七、责任限制</h4>
-          <p>在法律允许的最大范围内，对于因使用本站而产生的间接、偶然或后果性损失，本站不承担责任。</p>
-          <h4>八、协议的修改</h4>
-          <p>本站有权视运营需要修订本协议，修订后于页面公布之日起生效；重大变更将以适当方式提示。您继续使用本站即视为接受修订后的协议。</p>
-          <h4>九、违约处理</h4>
-          <p>如您违反本协议或相关法律法规，本站有权视情节采取警示、限制或终止您的访问权限等措施，并保留依法追究责任的权利。</p>
-          <h4>十、争议解决与法律适用</h4>
-          <p>1. 本协议的订立、履行与解释均适用中华人民共和国（大陆地区）法律（不含冲突法规则）。</p>
-          <p>2. 因本协议产生的争议，双方应友好协商解决；协商不成的，任何一方可向本站运营者所在地有管辖权的人民法院提起诉讼。</p>
-          <h4>十一、可分性与完整协议</h4>
-          <p>本协议任何条款被认定为无效或不可执行，不影响其余条款的效力。本协议构成双方就使用本站达成的完整约定。</p>
-        </div>
-        <div class="legal-panel" data-lpanel="privacy">
-          <h3>隐私与版权声明</h3>
-          <h4>一、我们收集的信息</h4>
-          <p>1. 您主动提供的信息：如注册或登录时的账号信息（邮箱/用户名）、您上传或提交的内容等。</p>
-          <p>2. 自动收集的信息：为提供服务与改进体验，本站可能通过登录状态、公告已读记录、本地存储（如浏览器 localStorage）等方式记录必要的使用信息，包括但不限于您的访问行为、阅读状态、偏好设置等。</p>
-          <h4>二、信息的使用目的</h4>
-          <p>收集的信息仅用于：提供并改进服务、维护账号与权限、实现公告与已读状态、优化内容展示、保障本站安全与合规运营。本站不会将您的个人信息用于与提供服务无关的目的。</p>
-          <h4>三、信息的存储与安全</h4>
-          <p>1. 本站将采取合理的技术与管理措施保护您的信息安全，防止信息被未经授权地访问、使用、修改或泄露。</p>
-          <p>2. 尽管我们尽力保障安全，但互联网环境下不存在百分之百安全的传输与存储，请您理解并知悉相关风险。</p>
-          <h4>四、信息的分享与披露</h4>
-          <p>1. 本站不会向无关第三方出售或出租您的个人信息。</p>
-          <p>2. 除下列情形外，本站不会披露您的个人信息：获得您的明确同意；依据法律法规、司法机关或政府部门的要求；为保护本站及用户合法权益所必需。</p>
-          <h4>五、Cookie 与本地存储</h4>
-          <p>本站可能使用浏览器本地存储（如 localStorage/会话存储）来记录您的同意状态、阅读记录、筛选偏好等，以提升使用体验。您可通过浏览器设置清理或限制相关存储。</p>
-          <h4>六、您的权利</h4>
-          <p>您有权查询、更正、删除您提供的个人信息，或撤回相关授权。如需行使相关权利或就个人信息问题提出疑问，可通过站内联系方式与本站取得联系，我们将依法依规处理。</p>
-          <h4>七、未成年人保护</h4>
-          <p>本站服务主要面向具备完全民事行为能力的用户。若您为未成年人，应在监护人同意与指导下使用本站。</p>
-          <h4>八、版权说明</h4>
-          <p>1. 本站展示的图片与内容，其版权归相应权利人所有；本站仅作展示、学习与研究用途。</p>
-          <p>2. 未经权利人或本站明确授权，请勿擅自下载、转载、复制、商用或用于其它侵权用途。用户上传的内容责任由上传者自行承担。</p>
-          <h4>九、侵权处理</h4>
-          <p>若您认为本站内容侵犯了您的合法权益（包括但不限于著作权、肖像权、商标权等），请及时与本站联系，并提供权属证明与相关说明；我们核实后将依法依规及时处理。</p>
-          <h4>十、政策的更新</h4>
-          <p>本站可能根据法律法规或运营需要更新本声明，更新后于页面公布之日起生效。重大变更将以适当方式提示。</p>
-          <h4>十一、联系方式</h4>
-          <p>如对本声明或个人信息保护有任何疑问、建议或投诉，欢迎通过本站公示的联系方式与运营者取得联系。</p>
-        </div>
-      </div>
-      <div class="legal-foot">
-        <label class="legal-agree">
-          <input type="checkbox" id="legal-agree">
-          <span>我已阅读并同意上述《免责声明》《用户协议》及《隐私与版权声明》</span>
-        </label>
-        <button type="button" class="btn-primary" id="legal-enter">同意并进入</button>
+        <p class="hint">售罄率 25% → 春节日均销只剩 <b>99%</b>，不及 1 月初低谷期。热销款售罄率一旦到 25%，春节等于白过——备货深度就是销量的乘数，也是售罄健康分的分数。</p>
+        <div class="verdict">在本地仓模式下，售罄还会扣「售罄健康分」，直接影响活动报名与加站 —— 见第 04 章。</div>
       </div>
     </div>
   </div>
+</section>
+
+<section class="block" id="ch02">
+  <div class="wrap">
+    <div class="chapter reveal">
+      <div class="ch-num">02</div>
+      <div>
+        <div class="ch-kicker">第 02 章 / RHYTHM</div>
+        <h2 class="ch-title">备货节奏</h2>
+        <p class="ch-sub">时间倒推表与四个春节断点</p>
+      </div>
+    </div>
+
+    <div class="sub reveal">
+      <div class="subhead">
+        <h3>先盘模式：两种打法，各管一类款</h3>
+        <span class="tag">本地仓两大模式</span>
+      </div>
+      <div class="g2">
+        <div class="mode a">
+          <div class="mode-top">
+            <div>
+              <h4>本地仓 · 备货模式</h4>
+              <p class="lead">提前把货备到海外仓，订单来了本地直发</p>
+            </div>
+            <span class="mode-k">01</span>
+          </div>
+          <dl>
+            <div><dt>适用款</dt><dd>爆旺款、活动报名款、春夏主力款，以及销量可预判的稳定款</dd></div>
+            <div><dt>春节风险</dt><dd>仓库爆仓、入库上架变慢、尾程紧张；错过最晚头程节点就只能转空运，成本翻倍</dd></div>
+            <div><dt>应对建议</dt><dd>备货量上浮 20%–50%，最晚头程节点前发出大货；错峰发运，主库存 1 月底前到仓，除夕前可售 ≥30 天</dd></div>
+          </dl>
+          <div class="keyact">关键动作：锁舱位 → 错峰发运 → 1 月底前主库存到仓</div>
+        </div>
+        <div class="mode b">
+          <div class="mode-top">
+            <div>
+              <h4>本地仓 · 长时效模式</h4>
+              <p class="lead">有订单后再发空运，先卖后补</p>
+            </div>
+            <span class="mode-k">02</span>
+          </div>
+          <dl>
+            <div><dt>适用款</dt><dd>长尾款、低销款、测款期新品等还不确定能不能卖起来的款</dd></div>
+            <div><dt>春节风险</dt><dd>头程涨价、舱位紧张、仓库爆仓、尾程紧张；等卖起来再补，周期上已经来不及</dd></div>
+            <div><dt>应对建议</dt><dd>盯紧可售天数：&lt;50 天启动海运补货、&lt;20 天空运紧急补货；一旦跑成爆旺款，提前转本地仓备货，把库存前置</dd></div>
+          </dl>
+          <div class="keyact">关键动作：每周盯可售天数 → 跑成爆款即转备货模式</div>
+        </div>
+      </div>
+      <div class="choose">
+        <div><b>走得动的</b>确定卖得动的 → 走备货模式（提前发海运）</div>
+        <div><b>还没跑起来</b>还没跑起来的 → 走长时效模式（空运试销）</div>
+        <div><b>跑成爆款</b>长时效卖爆了 → 立刻转备货、把库存前置</div>
+      </div>
+      <div class="verdict">半托管的核心变量是头程时间：货在海上、需求在涨 —— 备货节点必须比全托管再提前 30–45 天。</div>
+    </div>
+
+    <div class="sub reveal">
+      <div class="subhead">
+        <h3>四个断点：缺一环就断链</h3>
+        <span class="tag">春节时间轴上的四个危险点</span>
+      </div>
+      <div class="panel">
+        <ol class="breaklist">
+          <li class="bp">
+            <span class="bp-num">01</span>
+            <h4>工厂停工</h4>
+            <p>1 月中下旬陆续停产，元宵后复工；节前一周基本排不进单。</p>
+            <div class="handle"><b>应对</b>1 月中前完成生产，2 月底前的量提前锁产能</div>
+          </li>
+          <li class="bp">
+            <span class="bp-num">02</span>
+            <h4>头程停运</h4>
+            <p>春节前 2 周起舱位紧张、部分线路停运、运费上浮。</p>
+            <div class="handle"><b>应对</b>提前 3 周锁舱，多备 1–2 家头程服务商</div>
+          </li>
+          <li class="bp">
+            <span class="bp-num">03</span>
+            <h4>海外仓爆仓</h4>
+            <p>春节前 2 周是收货高峰，入库时效延长、上架变慢。</p>
+            <div class="handle"><b>应对</b>错峰发运，主库存 1 月底前到仓</div>
+          </li>
+          <li class="bp">
+            <span class="bp-num">04</span>
+            <h4>尾程紧张</h4>
+            <p>海外仓人力不足＋服务商假期，揽收与派送降速。</p>
+            <div class="handle"><b>应对</b>提前申请运力保障；时效按 +2 天预留</div>
+          </li>
+        </ol>
+        <div class="verdict">把这四个时间点写进日历：1 月中（停产）、1 月底（主库存到仓）、春节前 2 周（收货高峰 / 停运）、除夕（可售 ≥30 天）。</div>
+      </div>
+    </div>
+
+    <div class="sub reveal">
+      <div class="subhead">
+        <h3>按 2/5 到仓倒推：各区域最晚发货窗口</h3>
+        <span class="tag">到仓日 2027 年 2 月 5 日（除夕）</span>
+      </div>
+      <div class="panel">
+        <p class="hint" style="margin:0 0 14px">倒推逻辑：到仓日 − 运输时效 = 最晚发货日（时效含头程 + 入仓）</p>
+        <div class="legend">
+          <span><i class="sea"></i>海运</span>
+          <span><i class="air"></i>空运</span>
+          <span><i class="dead"></i>2/5 到仓线</span>
+        </div>
+        <div class="gantt-scroll">
+          <div class="gantt">
+            <div class="gantt-axis">
+              <span style="left:0%">12/25</span>
+              <span style="left:16.67%">1/1</span>
+              <span style="left:33.33%">1/8</span>
+              <span style="left:50%">1/15</span>
+              <span style="left:66.67%">1/22</span>
+              <span style="left:83.33%">1/29</span>
+              <span class="end" style="left:100%">2/5 到仓</span>
+            </div>
+            <div class="gantt-row">
+              <div class="gantt-label"><b>美国</b><span>海运 25–40 天<br />空运 7–15 天</span></div>
+              <div class="gantt-track">
+                <i class="gantt-grid" style="left:16.67%"></i><i class="gantt-grid" style="left:33.33%"></i><i class="gantt-grid" style="left:50%"></i><i class="gantt-grid" style="left:66.67%"></i><i class="gantt-grid" style="left:83.33%"></i>
+                <div class="gantt-bar sea" style="left:4.76%;width:35.71%">12/27 – 1/11</div>
+                <div class="gantt-bar air" style="left:64.29%;width:19.05%">1/21 – 1/29</div>
+                <i class="gantt-dead"></i>
+              </div>
+            </div>
+            <div class="gantt-row">
+              <div class="gantt-label"><b>澳新</b><span>海运 20–30 天<br />空运 3–7 天</span></div>
+              <div class="gantt-track">
+                <i class="gantt-grid" style="left:16.67%"></i><i class="gantt-grid" style="left:33.33%"></i><i class="gantt-grid" style="left:50%"></i><i class="gantt-grid" style="left:66.67%"></i><i class="gantt-grid" style="left:83.33%"></i>
+                <div class="gantt-bar sea" style="left:28.57%;width:23.81%">1/6 – 1/16</div>
+                <div class="gantt-bar air" style="left:83.33%;width:9.52%">1/29 – 2/2</div>
+                <i class="gantt-dead"></i>
+              </div>
+            </div>
+            <div class="gantt-row">
+              <div class="gantt-label"><b>拉美</b><span>海运 20–30 天<br />空运 3–7 天</span></div>
+              <div class="gantt-track">
+                <i class="gantt-grid" style="left:16.67%"></i><i class="gantt-grid" style="left:33.33%"></i><i class="gantt-grid" style="left:50%"></i><i class="gantt-grid" style="left:66.67%"></i><i class="gantt-grid" style="left:83.33%"></i>
+                <div class="gantt-bar sea" style="left:28.57%;width:23.81%">1/6 – 1/16</div>
+                <div class="gantt-bar air" style="left:83.33%;width:9.52%">1/29 – 2/2</div>
+                <i class="gantt-dead"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="swipe-hint">← 左右滑动查看完整时间轴 →</p>
+        <div class="verdict">2/5 除夕到仓：海运最晚 1/11（美国）、1/16（澳新 / 拉美）装船；空运最晚 1/29（美国）、2/2（澳新 / 拉美）发出，春节前只够空运补缺口。</div>
+        <p class="hint">时效为区间值（头程 + 入仓），请按实际服务商确认；旺季舱位紧张时再提前 1–2 周。</p>
+      </div>
+    </div>
+
+    <div class="sub reveal">
+      <div class="subhead">
+        <h3>发货节奏：分五段走，主库存 1 月底前发完</h3>
+        <span class="tag">发货量占比</span>
+      </div>
+      <div class="panel">
+        <div class="flowbar" aria-hidden="true">
+          <div class="flowseg" style="flex:20;background:linear-gradient(180deg,#7c110c,#5f0c09)">20%</div>
+          <div class="flowseg" style="flex:50;background:linear-gradient(180deg,#a71d13,#891510)">50%</div>
+          <div class="flowseg" style="flex:15;background:linear-gradient(180deg,#bb3823,#a02519)">15%</div>
+          <div class="flowseg" style="flex:10;background:linear-gradient(180deg,#c58a3e,#b07429)">10%</div>
+          <div class="flowseg" style="flex:5;background:linear-gradient(180deg,#cbab6a,#b9914a)">5%</div>
+        </div>
+        <div class="stages">
+          <div class="stage">
+            <div class="sd">12/22 – 1/10</div>
+            <h4>锁舱 · 起量</h4>
+            <p>高销款逐步加深发货，先锁海运舱位与服务商</p>
+          </div>
+          <div class="stage">
+            <div class="sd">1/11 – 1/25</div>
+            <h4>峰值 · 发完主库存</h4>
+            <p>高销款加深至峰值，错峰发运，日均销每日复核</p>
+          </div>
+          <div class="stage">
+            <div class="sd">1/26 – 1/31</div>
+            <h4>维持 · 补低销款</h4>
+            <p>维持天数，对低销款查漏补缺；确认在途到仓</p>
+          </div>
+          <div class="stage">
+            <div class="sd">2/01 – 2/05</div>
+            <h4>停大货 · 转空运</h4>
+            <p>停止大货发运，转空运 / 卡航补缺口</p>
+          </div>
+          <div class="stage">
+            <div class="sd">2/06 起</div>
+            <h4>值班 · 查漏补缺</h4>
+            <p>海外仓与客服值班，尾程盯时效</p>
+          </div>
+        </div>
+        <div class="verdict">两条硬指标：主库存 1 月底前发出 ｜ 除夕前热销款库存可售天数 ≥30 天（能到 45–60 天更稳）。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="ch03">
+  <div class="wrap">
+    <div class="chapter reveal">
+      <div class="ch-num">03</div>
+      <div>
+        <div class="ch-kicker">第 03 章 / CALCULATION</div>
+        <h2 class="ch-title">备货量测算</h2>
+        <p class="ch-sub">两套公式、上浮系数与分级备货</p>
+      </div>
+    </div>
+
+    <div class="sub reveal">
+      <div class="subhead">
+        <h3>两套公式：先算安全库存，再算要补多少</h3>
+        <span class="tag">日常 / 大促 与 春节专项</span>
+      </div>
+      <div class="g2">
+        <div class="fmlcard">
+          <div class="fl"><b>A</b>本地仓通用公式（日常 / 大促）</div>
+          <h4>先算安全库存，再算需补货量</h4>
+          <div class="formula-block formula">
+            安全库存 <span class="op">=</span>（头程 <span class="op">+</span> 入库 <span class="op">+</span> 预留）<span class="op">×</span> 上浮系数 <span class="op">×</span> 日均销量
+          </div>
+          <div class="formula-block formula">
+            需补货量 <span class="op">=</span>（安全库存 <span class="op">+</span> 在途）<span class="op">−</span> 仓内 <span class="op">−</span> 已发出在途
+          </div>
+          <p class="fmlnote">头程按航线取实际时效，入库按 <b>2 天</b>，预留 <b>7–8 天</b>；上浮系数见下。</p>
+        </div>
+        <div class="fmlcard b">
+          <div class="fl"><b>B</b>春节专项公式（备到 2 月 27 日）</div>
+          <h4>按 58 天备货，一次性备到终点</h4>
+          <div class="formula-block formula">
+            备货件数 <span class="op">=</span> 1 月初日均销 <span class="op">×</span> 系数 <span class="op">×</span> <span class="v">58</span> 天 <span class="op">−</span> 已有库存
+          </div>
+          <p class="fmlnote">已有库存 = 仓内 + 在途 + 卖家仓；<b>58 天</b> = 1 月初到元宵后一周（2 月 27 日）。</p>
+          <p class="fmlnote">两条公式算的是同一件事：把「到货前的这段空窗」用库存垫平。</p>
+        </div>
+      </div>
+      <div class="notes3">
+        <div class="note3">
+          <h5>头程是变量</h5>
+          <p>海运 25–50 天，按航线取上限算安全天数。</p>
+        </div>
+        <div class="note3">
+          <h5>系数是杠杆</h5>
+          <p>常规 1.4、春夏 2.0、秋冬 0.7。</p>
+        </div>
+        <div class="note3">
+          <h5>58 天是终点</h5>
+          <p>按到 2 月 27 日备，而非到春节当天。</p>
+        </div>
+      </div>
+      <div class="verdict">两条公式算的是同一件事：把「到货前的这段空窗」用库存垫平 —— 空窗越长，系数和垫的货越多。</div>
+    </div>
+
+    <div class="sub reveal">
+      <div class="subhead">
+        <h3>上浮系数：按「款的属性」分档，不搞一刀切</h3>
+        <span class="tag">建议系数区间</span>
+      </div>
+      <div class="panel">
+        <div class="coef coef-grid reveal">
+          <div class="coef-row">
+            <div class="coef-name">常规 / 非季节敏感<small>销量平稳的老款，按 1 月初日均销测算</small></div>
+            <div class="coef-track"><div class="coef-span" style="left:41.18%;width:11.76%"></div></div>
+            <div class="coef-val">1.2–1.4</div>
+          </div>
+          <div class="coef-row">
+            <div class="coef-name">春夏款 / 上升趋势<small>2–3 月增幅最大，直接取上限</small></div>
+            <div class="coef-track"><div class="coef-span" style="left:58.82%;width:29.41%"></div></div>
+            <div class="coef-val">1.5–2.0</div>
+          </div>
+          <div class="coef-row">
+            <div class="coef-name">秋冬款 / 下降趋势<small>过季风险，少备并及时转清仓</small></div>
+            <div class="coef-track"><div class="coef-span cool" style="left:11.76%;width:17.65%"></div></div>
+            <div class="coef-val">0.7–1.0</div>
+          </div>
+          <div class="coef-row">
+            <div class="coef-name">爆旺款（配合 ROAS / 广告）<small>在基础档上再叠一层，销量上限不可预判</small></div>
+            <div class="coef-track"><div class="coef-span warm" style="left:52.94%;width:11.76%"></div></div>
+            <div class="coef-val">1.4–1.6</div>
+          </div>
+          <div class="coef-axis">
+            <div></div>
+            <div class="ticks" style="position:relative;display:block;height:18px">
+              <span style="position:absolute;left:0%;font-family:var(--num);font-size:12px;color:var(--muted)">0.5</span>
+              <span style="position:absolute;left:29.41%;transform:translateX(-50%);font-family:var(--num);font-size:12px;color:var(--muted)">1.0</span>
+              <span style="position:absolute;left:58.82%;transform:translateX(-50%);font-family:var(--num);font-size:12px;color:var(--muted)">1.5</span>
+              <span style="position:absolute;left:88.24%;transform:translateX(-50%);font-family:var(--num);font-size:12px;color:var(--muted)">2.0</span>
+            </div>
+            <div></div>
+          </div>
+        </div>
+        <div class="noteband">日均销基线 <b>=</b> 今年当期销量 × 50% + 去年同期销量 × 50%</div>
+        <div class="verdict">系数往上取，是把「卖不完」的风险换成「卖断货」的风险；本地仓的售罄成本远高于压货成本。</div>
+      </div>
+    </div>
+
+    <div class="sub reveal">
+      <div class="subhead">
+        <h3>三层库存缓冲：别把货全放在仓内</h3>
+        <span class="tag">在仓 / 在途 / 自有 · 供应商</span>
+      </div>
+      <div class="panel">
+        <div class="g2" style="align-items:start">
+          <div>
+            <table class="btable">
+              <thead>
+                <tr><th>运输方式</th><th>在仓库存（安全天数）</th><th>在途库存</th><th>自有 / 供应商</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>海运</td><td class="hi">&gt; 60<small>天</small></td><td>30<small>天</small></td><td>30<small>天</small></td></tr>
+                <tr><td>空运</td><td class="hi">&gt; 30<small>天</small></td><td>30<small>天</small></td><td>30<small>天</small></td></tr>
+              </tbody>
+            </table>
+            <p class="hint">春节把「在途」这一层直接拉长：海运 25–50 天，等于在途天数本身就是变量。</p>
+          </div>
+          <div>
+            <div class="warnline">
+              <div class="warnbox">
+                <b>&lt; 50 天</b>
+                <span>启动海运 / 卡航补货</span>
+              </div>
+              <div class="warnbox">
+                <b>&lt; 20 天</b>
+                <span>只能空运紧急补货</span>
+              </div>
+            </div>
+            <p class="hint">预警线每天看一次，不要等到下架才反应。</p>
+            <div class="noteband"><b>春节建议</b>：在仓安全天数比常规再上浮 15–20 天，把海运周期整个垫进去。</div>
+          </div>
+        </div>
+        <div class="verdict">三条腿走路：仓内垫当下、在途垫船期、自有 / 供应商垫突发 —— 任何一层单独拉满都不安全。</div>
+      </div>
+    </div>
+
+    <div class="sub reveal">
+      <div class="subhead">
+        <h3>类目加码：去年卖爆又卖断的，今年多备 40%</h3>
+        <span class="tag">安全库存天数上浮 ≥40%</span>
+      </div>
+      <div class="steps3">
+        <div class="step3">
+          <span class="sno">01</span>
+          <h4>先筛类目</h4>
+          <p>按去年同期增幅 + 售罄率排序，排在前面的类目，安全库存天数上浮 ≥40%</p>
+          <span class="path">数据中心 - 销量分析</span>
+        </div>
+        <div class="step3">
+          <span class="sno">02</span>
+          <h4>再看趋势</h4>
+          <p>销量曲线连续上扬的款，系数直接取上限；上线两周就起量的新品早发早测</p>
+          <span class="path">销售管理 - 销售数据</span>
+        </div>
+        <div class="step3">
+          <span class="sno">03</span>
+          <h4>最后看工期</h4>
+          <p>工期长、工艺复杂、产能受限的款（棉服、羽绒、牛仔裤、夹克），宁早勿晚</p>
+          <span class="path">销售管理 - 生产信息</span>
+        </div>
+      </div>
+      <div class="priority">
+        <span style="background:transparent;color:var(--muted);padding-left:0">重点加码方向</span>
+        <span>节日款</span><span>春夏款</span><span>热销款商品</span>
+      </div>
+      <div class="verdict">参考黑五的做法：把「去年同期增幅高 + 售罄严重」的类目单独拉一张表，直接在这些类目上加 buffer。</div>
+    </div>
+
+    <div class="sub reveal">
+      <div class="subhead">
+        <h3>先备四类款，再谈全店备货</h3>
+        <span class="tag">优先分配备货额度</span>
+      </div>
+      <div class="panel">
+        <div class="ranklist">
+          <div class="rank">
+            <span class="rno">01</span>
+            <span class="rn">热销款</span>
+            <span class="rd">达到销量门槛、需高优备货的款，备货量优先给</span>
+            <span class="rp">销售管理 - 是否热销款</span>
+          </div>
+          <div class="rank">
+            <span class="rno">02</span>
+            <span class="rn">春夏热销复售款</span>
+            <span class="rd">去年春夏爆款，当前库存不足，可发货激活复售</span>
+            <span class="rp">销售管理 - SKU 标签 - 秋冬复售 SKU</span>
+          </div>
+          <div class="rank">
+            <span class="rno">03</span>
+            <span class="rn">季节 / 节日款</span>
+            <span class="rd">情人节、复活节、春夏元素的商品</span>
+            <span class="rp">销售管理 - 节日 / 季节标签</span>
+          </div>
+          <div class="rank">
+            <span class="rno">04</span>
+            <span class="rn">长工期款</span>
+            <span class="rd">工期长或工艺复杂：棉服、羽绒、牛仔裤、夹克等</span>
+            <span class="rp">销售管理 - 生产信息 - 修改</span>
+          </div>
+        </div>
+        <div class="priority">
+          <span style="background:transparent;color:var(--muted);padding-left:0">资源有限时</span>
+          <span>热销款</span><i>&gt;</i><span>春夏款</span><i>&gt;</i><span>节日款</span><i>&gt;</i><span>长工期款</span><i>&gt;</i><span>其他常规款</span>
+        </div>
+        <p class="hint"><b>标签不是摆设：</b>季节 / 节日标签同时决定了「季节款售罄豁免」，节日期间不算售罄（详见第 04 章）。</p>
+        <p class="hint"><b>新品：</b>按上新后最新销量测算，早发早测；两周内起量的直接拉到春夏档上限。</p>
+      </div>
+    </div>
+
+    <div class="sub reveal">
+      <div class="subhead">
+        <h3>滞销款：以销代退，别让它占着备货额度</h3>
+        <span class="tag">腾出额度给热销款</span>
+      </div>
+      <div class="steps3">
+        <div class="step3">
+          <span class="sno">01</span>
+          <h4>活动机遇商品邀约</h4>
+          <p>报名享免退货，价格优势长效引流</p>
+          <span class="path">店铺营销 - 营销活动 - 活动机遇商品</span>
+        </div>
+        <div class="step3">
+          <span class="sno">02</span>
+          <h4>主动筛选即将退回的商品</h4>
+          <p>退回商品重新销售</p>
+          <span class="path">库存管理 - 退回商品库存管理</span>
+        </div>
+        <div class="step3">
+          <span class="sno">03</span>
+          <h4>报名清仓进阶活动</h4>
+          <p>享 DEALS 专区资源，获取底部钻石级 C 位入口</p>
+          <span class="path">店铺营销 - 营销活动 - 清仓进阶</span>
+        </div>
+      </div>
+      <div class="verdict">春节备货额度就这么点：清掉滞销，热销款才能多备一层。</div>
+      <p class="hint">同时检查：连续 30 天滞销且不可售的 SKU，考虑在库存 &gt; 0 时主动下架，避免占用坑位与考核指标。</p>
+    </div>
+
+    <div class="sub reveal">
+      <div class="subhead">
+        <h3>三道算术题：套公式，30 秒出结果</h3>
+        <span class="tag">套 B 公式 · 备货件数</span>
+      </div>
+      <div class="g3">
+        <div class="card">
+          <span class="tag">A · 常规款</span>
+          <p style="font-size:13px;color:var(--muted);margin-top:12px">1 月初日均销 <b>15</b> 件 · 已有库存 <b>200</b> 件 · 系数 <b>1.4</b></p>
+          <div style="font-family:var(--num);font-size:20px;font-weight:700;letter-spacing:.04em;margin-top:10px">15 × 1.4 × 58 − 200</div>
+          <div class="num" style="font-size:56px;font-weight:800;line-height:1;color:var(--crimson);margin-top:6px">1018<span style="font-family:var(--sans);font-size:14px;font-weight:600;margin-left:4px">件</span></div>
+          <p class="hint" style="margin-top:8px">建议 1 月 20 日前完成生产</p>
+        </div>
+        <div class="card">
+          <span class="tag">B · 春夏款</span>
+          <p style="font-size:13px;color:var(--muted);margin-top:12px">1 月初日均销 <b>50</b> 件 · 已有库存 <b>1200</b> 件 · 系数 <b>1.8</b></p>
+          <div style="font-family:var(--num);font-size:20px;font-weight:700;letter-spacing:.04em;margin-top:10px">50 × 1.8 × 58 − 1200</div>
+          <div class="num" style="font-size:56px;font-weight:800;line-height:1;color:var(--crimson);margin-top:6px">4020<span style="font-family:var(--sans);font-size:14px;font-weight:600;margin-left:4px">件</span></div>
+          <p class="hint" style="margin-top:8px">春夏向上，取上限并优先排产</p>
+        </div>
+        <div class="card" style="background:linear-gradient(160deg,rgba(195,155,82,.1),rgba(255,253,248,.4))">
+          <span class="tag">C · 秋冬款</span>
+          <p style="font-size:13px;color:var(--muted);margin-top:12px">1 月初日均销 <b>80</b> 件 · 已有库存 <b>4000</b> 件 · 系数 <b>0.7</b></p>
+          <div style="font-family:var(--num);font-size:20px;font-weight:700;letter-spacing:.04em;margin-top:10px">80 × 0.7 × 58 − 4000</div>
+          <div class="num" style="font-size:56px;font-weight:800;line-height:1;color:#8a6a2e;margin-top:6px">−752<span style="font-family:var(--sans);font-size:14px;font-weight:600;margin-left:4px">件</span></div>
+          <p class="hint" style="margin-top:8px">无需补货，转清仓 / 以销代退</p>
+        </div>
+      </div>
+      <p class="hint">算出的是「采购件数」，不是「发运件数」：分批发运时，每批用最新日均销重算一次。已有库存 = 仓内 + 在途 + 卖家仓；缺货的款系数取上限，压货的款先把系数调下来。</p>
+
+      <div class="calc" style="margin-top:22px">
+        <div class="calc-fields">
+          <div class="g2" style="gap:12px">
+            <div class="calc-field">
+              <label for="cSales">1 月初日均销（件）</label>
+              <input id="cSales" type="number" inputmode="decimal" min="0" step="1" value="15" />
+            </div>
+            <div class="calc-field">
+              <label for="cStock">已有库存（仓内 + 在途 + 卖家仓）</label>
+              <input id="cStock" type="number" inputmode="decimal" min="0" step="1" value="200" />
+            </div>
+          </div>
+          <div class="calc-field">
+            <label for="cCoef">上浮系数</label>
+            <input id="cCoef" type="number" inputmode="decimal" min="0.1" max="3" step="0.1" value="1.4" />
+          </div>
+          <div class="chips">
+            <span>快速选择</span>
+            <button type="button" class="chip-btn on" data-c="1.4">1.4 常规</button>
+            <button type="button" class="chip-btn" data-c="1.8">1.8 春夏</button>
+            <button type="button" class="chip-btn" data-c="0.7">0.7 秋冬</button>
+            <button type="button" class="chip-btn" data-c="1.6">1.6 爆旺</button>
+          </div>
+        </div>
+        <div class="calc-out">
+          <div class="calc-exp" id="cExp">15 × 1.4 × 58 − 200</div>
+          <div class="calc-num"><b id="cNum">1018</b><span>件 · 采购件数</span></div>
+          <div class="calc-verdict" id="cVerdict">需补货 1018 件。建议 1 月 20 日前完成生产。</div>
+        </div>
+      </div>
+      <p class="hint">改一改你的日均销、库存与系数，立刻算出需要备多少。</p>
+    </div>
+
+    <div class="sub reveal">
+      <div class="subhead">
+        <h3>不会算？三个工具把数先跑出来</h3>
+        <span class="tag">工具给建议，判断靠人</span>
+      </div>
+      <div class="steps3">
+        <div class="step3">
+          <span class="sno">01</span>
+          <h4>数据中心 · 销量分析</h4>
+          <p>看爆旺款标签、可售天数、销量趋势；全球区与欧区分开看</p>
+          <span class="path">数据中心 - 销量分析</span>
+        </div>
+        <div class="step3">
+          <span class="sno">02</span>
+          <h4>备货量测算工具</h4>
+          <p>可填写卖家仓库存，系统结合销售趋势与商品标签测算目标库存</p>
+          <span class="path">卖家中心 - 备货管理</span>
+        </div>
+        <div class="step3">
+          <span class="sno">03</span>
+          <h4>销售管理 · 销售数据</h4>
+          <p>拉 1 月初日均销与去年同期数据，做 50 / 50 基线</p>
+          <span class="path">销售管理 - 销售数据</span>
+        </div>
+      </div>
+      <div class="verdict">工具给建议，判断靠人：系数、工期、产能，最后还是要自己拍板并留出 buffer。</div>
+      <p class="hint">每天上午固定 10 分钟：看可售天数 → 看新增售罄 → 发一次货，比周末集中处理有效得多。</p>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="ch04">
+  <div class="wrap">
+    <div class="chapter reveal">
+      <div class="ch-num">04</div>
+      <div>
+        <div class="ch-kicker">第 04 章 / ANTI-SELLOUT</div>
+        <h2 class="ch-title">防售罄手册</h2>
+        <p class="ch-sub">售罄健康分与三个救命动作</p>
+      </div>
+    </div>
+
+    <div class="sub reveal">
+      <div class="subhead">
+        <h3>售罄健康分：本地仓的「信用分」</h3>
+        <span class="tag">新增售罄次数 · 30 天滚动</span>
+      </div>
+      <div class="panel">
+        <dl class="deflist">
+          <div class="defrow">
+            <dt>看什么</dt>
+            <dd>过去 30 日的「新增售罄」：前一天未售罄、今日售罄</dd>
+          </div>
+          <div class="defrow">
+            <dt>排序逻辑</dt>
+            <dd>售罄率、售罄影响 GMV、售罄影响 GMV 占比，在所属类目的排名</dd>
+          </div>
+          <div class="defrow">
+            <dt>剔除项</dt>
+            <dd>非卖家操作原因导致的下站</dd>
+          </div>
+          <div class="defrow">
+            <dt>分区计算</dt>
+            <dd>全球区 / 欧区独立计算，只影响所在区的活动报名与加站</dd>
+          </div>
+          <div class="defrow">
+            <dt>两个维度</dt>
+            <dd>店铺售罄健康分 与 商品售罄健康分，两者共同决定能不能报活动、能不能加站</dd>
+          </div>
+        </dl>
+        <div class="g2" style="margin-top:16px">
+          <div class="card" style="border-left:3px solid var(--crimson)">
+            <div style="font-size:11.5px;letter-spacing:.16em;color:var(--muted)">维度 01</div>
+            <div style="font-family:var(--serif);font-size:20px;font-weight:900;margin-top:4px">店铺售罄健康分</div>
+          </div>
+          <div class="card" style="border-left:3px solid var(--gold)">
+            <div style="font-size:11.5px;letter-spacing:.16em;color:var(--muted)">维度 02</div>
+            <div style="font-family:var(--serif);font-size:20px;font-weight:900;margin-top:4px">商品售罄健康分</div>
+          </div>
+        </div>
+        <div class="verdict">售罄分看的是「新增售罄次数」，不是缺货天数 —— 偶尔断一天，和反复断三次，代价完全不同。</div>
+        <p class="hint">查询：数据中心 - 销量分析（全球区 / 欧区两个入口，数据独立）。</p>
+      </div>
+    </div>
+
+    <div class="sub reveal">
+      <div class="subhead">
+        <h3>三条红线：分数掉下去，活动就报不上</h3>
+        <span class="tag">拖动下方滑杆模拟</span>
+      </div>
+      <div class="panel">
+        <div class="redlines">
+          <div class="redline" data-op="ge" data-val="60">
+            <div class="rth">≥ 60 分</div>
+            <h4>可正常报名</h4>
+            <p>店铺分 ≥60 时，以「商品售罄健康分」作为报名门槛</p>
+          </div>
+          <div class="redline" data-op="lt" data-val="60">
+            <div class="rth">&lt; 60 分</div>
+            <h4>商品不可报名活动</h4>
+            <p>店铺分 &lt;60，全店商品失去活动报名资格</p>
+          </div>
+          <div class="redline" data-op="lt" data-val="50">
+            <div class="rth">&lt; 50 分</div>
+            <h4>不可加站（仅美国）</h4>
+            <p>已加站不受影响，但新增加站会被拦截</p>
+          </div>
+        </div>
+        <div class="g2" style="margin-top:16px">
+          <div class="noteband" style="margin-top:0"><b>商品维度</b>　店铺 ≥60，但商品 &lt;60 → 该商品不可报名</div>
+          <div class="noteband" style="margin-top:0"><b>春节目标</b>　店铺 + 爆旺款 均 &gt; 70</div>
+        </div>
+        <div class="sim">
+          <div class="sim-head">
+            <span>拖动滑杆，看看当前的分数意味着什么</span>
+            <b><span id="ssNum">72</span><small>分</small></b>
+          </div>
+          <input type="range" id="ssRange" min="30" max="90" step="1" value="72" aria-label="售罄健康分模拟" />
+          <div class="sim-zones" aria-hidden="true"><i></i><i></i><i></i></div>
+          <div class="sim-status" id="ssStatus"></div>
+        </div>
+        <p class="hint" style="margin-top:18px">春节是「一次补不到位」的高发期：提前把健康分刷到 70 以上，比节前救火便宜太多。健康分 30 天滚动计算，补货后不会立刻回升 —— 所以必须提前一个月把分养起来。</p>
+      </div>
+    </div>
+
+    <div class="sub reveal">
+      <div class="subhead">
+        <h3>A 一次补到位：按次数算，不是按天数算</h3>
+        <span class="tag">口径：前一天未售罄、今日售罄 = 1 次 · 单位 30 天</span>
+      </div>
+      <div class="panel">
+        <div class="g30-wrap">
+          <div class="g30-row">
+            <div class="g30-meta"><b>SKU 1</b><span>补了 3 次，每次补得不多</span></div>
+            <div class="g30" data-kind="a" aria-label="SKU 1 30 天售罄 3 次"></div>
+            <div class="g30-res bad">3 次售罄<em>→ 3 次扣分</em></div>
+          </div>
+          <div class="g30-row">
+            <div class="g30-meta"><b>SKU 2</b><span>售罄 1 次后持续缺货</span></div>
+            <div class="g30" data-kind="b" aria-label="SKU 2 30 天售罄 1 次"></div>
+            <div class="g30-res less">1 次售罄<em>→ 只算 1 次</em></div>
+          </div>
+        </div>
+        <div class="g30-legend">
+          <span><i class="l1"></i>有货</span>
+          <span><i class="l2"></i>售罄（计 1 次）</span>
+          <span><i class="l3"></i>缺货（不重复计次）</span>
+        </div>
+        <div class="noteband">结论：<b>宁可一次多补 10%，不要 30 天补 3 次。</b></div>
+        <div class="verdict">补 3 次 = 3 次售罄 = 3 倍扣分；补 1 次到位，分数只受 1 次影响。</div>
+        <p class="hint">批量补货时按 SKU 级别核算，不要用「总库存够」来判断——售罄分是按 SKU 算的。</p>
+      </div>
+    </div>
+
+    <div class="sub reveal">
+      <div class="subhead">
+        <h3>B / C 三个救命动作：预售、下架、重报</h3>
+        <span class="tag">比直接卖断货划算</span>
+      </div>
+      <div class="act3">
+        <div class="act">
+          <div class="aico"><b>1</b>救命动作 B-1</div>
+          <h4>在途转预售</h4>
+          <p>相当于提前 7 天销售；长时效转本地仓可开 15 天预售。</p>
+          <div class="arow"><b>路径</b><span>商品列表 - 库存字段 - 编辑；或下载模板批量导入</span></div>
+          <div class="arow warn"><b>注意</b><span>库存维护方式为「合作对接仓同步」时不可用</span></div>
+        </div>
+        <div class="act">
+          <div class="aico"><b>2</b>救命动作 B-2</div>
+          <h4>主动下架</h4>
+          <p>非爆旺款在库存 &gt; 0 时下架，不计售罄（建议库存改 1）。</p>
+          <div class="arow"><b>路径</b><span>商品列表 - 库存改为 1 后下架</span></div>
+          <div class="arow warn"><b>注意</b><span>爆旺款下架依然计售罄，只能靠备货</span></div>
+        </div>
+        <div class="act">
+          <div class="aico"><b>3</b>救命动作 C</div>
+          <h4>重获报名资格</h4>
+          <p>按参考补货量补齐每个 SKU，该 SPU 即可继续报名。</p>
+          <div class="arow"><b>路径</b><span>商品列表 - 按参考补货量补货</span></div>
+          <div class="arow warn"><b>注意</b><span>活动参考库存 ≥ 未来 14 日预测总销量</span></div>
+        </div>
+      </div>
+      <div class="verdict">预售是「把在途变可售」，下架是「把尾货体面退场」—— 两者都比直接卖断货划算。</div>
+    </div>
+
+    <div class="sub reveal">
+      <div class="subhead">
+        <h3>豁免与激励卡：被扣分别硬扛</h3>
+        <span class="tag">三类豁免 · 一张激励卡</span>
+      </div>
+      <div class="exempt">
+        <div class="card">
+          <div style="font-size:11.5px;letter-spacing:.16em;color:var(--muted)">三类豁免场景</div>
+          <div class="ex-list" style="margin-top:12px">
+            <div class="ex-item">
+              <b>新店保护</b>
+              <p>产生首个订单后，售罄分有 45 天豁免期</p>
+            </div>
+            <div class="ex-item">
+              <b>季节款</b>
+              <p>季节交替期间不算售罄，标签可联系小二查询</p>
+            </div>
+            <div class="ex-item">
+              <b>售罄分豁免奖励</b>
+              <p>经营分析 - 销量分析 - 售罄豁免奖励</p>
+            </div>
+          </div>
+        </div>
+        <div class="ex-card">
+          <div style="font-size:11.5px;letter-spacing:.16em;color:#8a6a2e">紧急道具</div>
+          <h4>售罄豁免激励卡</h4>
+          <div class="ex-facts">
+            <div><b>怎么拿</b>完成头程发货、推广商品、GMV 等挑战均有机会获得</div>
+            <div><b>管什么</b>豁免所在区：健康分 &lt;60 的报名限制、&lt;50 的加站限制</div>
+            <div><b>怎么用</b>需卖家手动触发，可叠加；生效后 14 天免罚，自动到期</div>
+            <div><b>有效期</b>获得后 60 天内启用；30 天内最多生效 2 次</div>
+          </div>
+        </div>
+      </div>
+      <div class="verdict">激励卡是「急救包」不是「护身符」：14 天一到照样扣分，根本解法还是备货到位。</div>
+    </div>
+
+    <div class="sub reveal">
+      <div class="subhead">
+        <h3>四个高频问题，一次说清</h3>
+        <span class="tag">点击展开答案</span>
+      </div>
+      <div class="panel" style="padding-top:8px;padding-bottom:8px">
+        <details class="faq" open>
+          <summary><span class="q">Q1</span><span>售罄后再下架，能挽回吗？</span><span class="plus"></span></summary>
+          <div class="ans"><span class="a">A</span><p>不能。按新增售罄算，被记的那天才影响分数；平常款可在库存 &gt; 0 时下架避免计数，爆旺款无论库存多少下架都算售罄。</p></div>
+        </details>
+        <details class="faq">
+          <summary><span class="q">Q2</span><span>补货后分数能立刻涨吗？</span><span class="plus"></span></summary>
+          <div class="ans"><span class="a">A</span><p>不能。滚动 30 天，补货后要等旧记录滚出；连续 30 天不售罄，分数一定回到 60 以上。</p></div>
+        </details>
+        <details class="faq">
+          <summary><span class="q">Q3</span><span>活动库存售罄会扣分吗？</span><span class="plus"></span></summary>
+          <div class="ans"><span class="a">A</span><p>不会。活动库存售罄不计入售罄健康分。</p></div>
+        </details>
+        <details class="faq">
+          <summary><span class="q">Q4</span><span>分数太低，怎么拿回报名资格？</span><span class="plus"></span></summary>
+          <div class="ans"><span class="a">A</span><p>每个 SKU 按参考补货量补齐后，该 SPU 可继续报名；且活动参考库存需 ≥ 未来 14 日预测总销量。</p></div>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="ch05">
+  <div class="wrap">
+    <div class="chapter reveal">
+      <div class="ch-num">05</div>
+      <div>
+        <div class="ch-kicker">第 05 章 / FULFILLMENT</div>
+        <h2 class="ch-title">履约与运营</h2>
+        <p class="ch-sub">头程尾程、春节打烊与合规自查</p>
+      </div>
+    </div>
+
+    <div class="sub reveal">
+      <div class="subhead">
+        <h3>头程与尾程：把能用的资源都用上</h3>
+        <span class="tag">锁比议价更重要</span>
+      </div>
+      <div class="perf">
+        <div class="perfcard">
+          <div class="ph"><b>HEAD</b><h4>头程：锁舱比议价更重要</h4></div>
+          <ul>
+            <li><span><b>查价：</b>卖家中心 - 备货管理 - 立即查价</span></li>
+            <li><span><b>下单：</b>卖家中心 - 备货管理 - 预约头程物流</span></li>
+            <li><span>用平台头程可享售罄分豁免、预售等权益，全程轨迹可视</span></li>
+            <li><span>春节前确认服务商放假安排，多备 1–2 家</span></li>
+          </ul>
+          <div class="modes4">
+            <span>海运 · 低成本</span>
+            <span>班列 · 性价比</span>
+            <span>卡航 · 快补</span>
+            <span>空运 · 救火</span>
+          </div>
+        </div>
+        <div class="perfcard">
+          <div class="ph"><b>TAIL</b><h4>尾程：提前锁运力，优先履约好的</h4></div>
+          <ul>
+            <li><span><b>运力保障申请：</b>配送管理 - 面单管理 - 运力保障申请</span></li>
+            <li><span>美国 FedEx 支持线上申请，门槛：日均发货 ≥ 7 个包裹</span></li>
+            <li><span>优先选择历史履约表现好的服务商</span></li>
+            <li><span>新上线的价格优势服务商可做备选，降低尾程成本</span></li>
+            <li><span>节假日时效按 +2 天预留，别把承诺时效卡死</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="verdict">旺季不是「发得出」就行，是「按时入仓、按时揽收」—— 两个环节都要提前锁资源。</div>
+    </div>
+
+    <div class="sub reveal">
+      <div class="subhead">
+        <h3>春节不打烊：留人、登记、一键复工</h3>
+        <span class="tag">三步走</span>
+      </div>
+      <div class="panel">
+        <div class="stay">
+          <div class="stay-item">
+            <div class="stay-no">STEP 01</div>
+            <h4>留人值班</h4>
+            <p>春节假期至少留 1 人值班发货；销量上涨时能及时补货，抢到春夏第一波。</p>
+            <p style="color:var(--muted);font-size:12.5px">排班表 + 值班人联系方式同步给运营</p>
+          </div>
+          <div class="stay-item">
+            <div class="stay-no">STEP 02</div>
+            <h4>打烊登记</h4>
+            <p>在首页弹窗横幅登记停止发货时间；打烊期内商品自动下架。</p>
+            <p style="color:var(--muted);font-size:12.5px">务必真实维护：与节后复售直接挂钩</p>
+          </div>
+          <div class="stay-item">
+            <div class="stay-no">STEP 03</div>
+            <h4>一键恢复营业</h4>
+            <p>登记后支持一键恢复，系统从 T+1 日恢复售卖。</p>
+            <p style="color:var(--muted);font-size:12.5px">恢复当天盯紧首波推单，别漏发货</p>
+          </div>
+        </div>
+        <div class="noteband"><b>积极发货且真实维护休假时间。</b>　注意：春节期间物流时效可能降级，强依赖时效的卖家，留人时长要慎重评估。</div>
+      </div>
+    </div>
+
+    <div class="sub reveal">
+      <div class="subhead">
+        <h3>合规自查：货物上架站点相关</h3>
+        <span class="tag">节前最容易「卡住」的一环</span>
+      </div>
+      <div class="comp">
+        <div class="comp-card">
+          <span class="stamp">影响上架</span>
+          <h4>GCC 资质</h4>
+          <p>证书与系统商品信息完全一致（实物、材质等）</p>
+        </div>
+        <div class="comp-card">
+          <span class="stamp">影响上架</span>
+          <h4>美国州站点 PFAS 管控</h4>
+          <p>合规中心填写是否含有 PFAS 物质</p>
+        </div>
+        <div class="comp-card">
+          <span class="stamp">影响上架</span>
+          <h4>加州 65 号提案</h4>
+          <p>合规中心填写无需警示 / 管控化学物质名称</p>
+        </div>
+      </div>
+      <div class="verdict">合规是节前最容易「卡住」的一环：审核不通过，备得再多的货也上不了架。</div>
+    </div>
+  </div>
+</section>
+
+<section class="block dark" id="ch06">
+  <div class="wrap">
+    <div class="chapter reveal">
+      <div class="ch-num">06</div>
+      <div>
+        <div class="ch-kicker">第 06 章 / ACTION</div>
+        <h2 class="ch-title">行动清单</h2>
+        <p class="ch-sub">今天、本周、1 月各做什么</p>
+      </div>
+    </div>
+
+    <div class="sub reveal">
+      <div class="subhead">
+        <h3>回去就做：今天、本周、1 月</h3>
+        <span class="tag">勾选进度自动保存</span>
+      </div>
+      <div class="ck-bar-wrap">
+        <span>行动进度</span>
+        <div class="ck-bar"><i id="ckBar"></i></div>
+        <b><span id="ckDone">0</span><small> / 12</small></b>
+        <button class="ck-reset" id="ckReset" type="button">重置</button>
+      </div>
+      <div class="checks stagger">
+        <div class="ckcol">
+          <h4>今天 <em>DAY 1</em></h4>
+          <div class="ck-sub">盘清家底</div>
+          <label class="check"><input type="checkbox" data-k="d1" /><span class="box"></span><span class="txt">导出全店 SKU 可售天数</span></label>
+          <label class="check"><input type="checkbox" data-k="d2" /><span class="box"></span><span class="txt">可售 &lt;50 天启动海运，&lt;20 天走空运</span></label>
+          <label class="check"><input type="checkbox" data-k="d3" /><span class="box"></span><span class="txt">列出爆旺款 + 春夏款清单</span></label>
+          <label class="check"><input type="checkbox" data-k="d4" /><span class="box"></span><span class="txt">查一次店铺与商品售罄健康分</span></label>
+        </div>
+        <div class="ckcol">
+          <h4>本周 <em>THIS WEEK</em></h4>
+          <div class="ck-sub">锁定资源</div>
+          <label class="check"><input type="checkbox" data-k="w1" /><span class="box"></span><span class="txt">按 58 天法则跑一遍备货量</span></label>
+          <label class="check"><input type="checkbox" data-k="w2" /><span class="box"></span><span class="txt">锁定头程舱位与服务商</span></label>
+          <label class="check"><input type="checkbox" data-k="w3" /><span class="box"></span><span class="txt">报名春节档活动</span></label>
+          <label class="check"><input type="checkbox" data-k="w4" /><span class="box"></span><span class="txt">确认尾程运力（≥7 件 / 天可申请保障）</span></label>
+        </div>
+        <div class="ckcol">
+          <h4>1 月 <em>JANUARY</em></h4>
+          <div class="ck-sub">执行与兜底</div>
+          <label class="check"><input type="checkbox" data-k="m1" /><span class="box"></span><span class="txt">1 月底前发完主库存</span></label>
+          <label class="check"><input type="checkbox" data-k="m2" /><span class="box"></span><span class="txt">完成打烊登记与排班</span></label>
+          <label class="check"><input type="checkbox" data-k="m3" /><span class="box"></span><span class="txt">合规标签 / GCC / 合规信息填写</span></label>
+          <label class="check"><input type="checkbox" data-k="m4" /><span class="box"></span><span class="txt">除夕前确认可售 ≥30 天</span></label>
+        </div>
+      </div>
+    </div>
+
+    <div class="numbers reveal">
+      <div class="numcard"><b>≥30<small style="font-size:.36em;font-family:var(--sans);font-weight:600;margin-left:3px">天</small></b><span>除夕前可售天数</span></div>
+      <div class="numcard"><b>3/10</b><span>备货终点 · 备到 3 月 10 日</span></div>
+      <div class="numcard"><b>&gt;70</b><span>售罄健康分目标</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="closing" id="end">
+  <div class="wrap">
+    <h2 class="reveal">春节备货不是多备，<br />而是<em>早备、备对款、备对量</em>。</h2>
+    <p class="thanks reveal">谢 谢 · 欢 迎 提 问</p>
+    <div class="tstrip reveal">
+      <div><b>T-45</b><span>选品报名</span></div>
+      <div><b>T-30</b><span>定备货量</span></div>
+      <div><b>T-14</b><span>在途 / 到仓</span></div>
+      <div><b>T-0</b><span>除夕可售 ≥30 天</span></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap" style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap">
+    <span>2027 春节海外备货作战指南 · 半托管本地仓</span>
+    <span>* 数据引自参考培训材料历史数据，仅供参考，以实际为准</span>
+  </div>
+</footer>
+
 <script>
 (function(){
-  try{
-    var a = localStorage.getItem('btrLegalV1');
-    if(a && a !== 'false'){
-      var o = document.getElementById('legal-overlay');
-      if(o){ o.classList.add('hidden'); }
+  var $=function(s,r){return (r||document).querySelector(s);};
+  var $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s));};
+
+  /* ---------- 顶部进度条 ---------- */
+  var prog=$('#progress'), sbFill=$('#sbFill'), sbPct=$('#sbPct');
+  var onScroll=function(){
+    var h=document.documentElement;
+    var max=h.scrollHeight-h.clientHeight;
+    var pct=max>0?(h.scrollTop/max*100):0;
+    prog.style.width=pct.toFixed(2)+'%';
+    if(sbFill) sbFill.style.width=pct.toFixed(2)+'%';
+    if(sbPct) sbPct.textContent=Math.round(pct)+'%';
+  };
+  window.addEventListener('scroll',onScroll,{passive:true});
+  window.addEventListener('resize',onScroll);
+  onScroll();
+
+  /* ---------- 滚动显现 ---------- */
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    },{threshold:0.1,rootMargin:'0px 0px -6% 0px'});
+    $$('.reveal,.stagger').forEach(function(el){io.observe(el);});
+  }else{
+    $$('.reveal,.stagger').forEach(function(el){el.classList.add('in');});
+  }
+
+  /* ---------- 章节导航高亮 ---------- */
+  var names={ch01:'01 趋势判断',ch02:'02 备货节奏',ch03:'03 备货量测算',ch04:'04 售罄红线',ch05:'05 履约与运营',ch06:'06 行动清单'};
+  var navcur=$('#navcur');
+  var links=$$('.sb-nav a');
+  var secs=$$('main section[id]');
+  if('IntersectionObserver' in window){
+    var io2=new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if(!e.isIntersecting) return;
+        var id=e.target.id;
+        if(names[id]) navcur.textContent=names[id];
+        links.forEach(function(a){
+          a.classList.toggle('active', a.getAttribute('href')==='#'+id);
+        });
+      });
+    },{rootMargin:'-42% 0px -52% 0px'});
+    secs.forEach(function(s){io2.observe(s);});
+  }
+
+  /* ---------- 移动端侧边栏抽屉 ---------- */
+  (function(){
+    var toggle=$('#sbToggle'), back=$('#sbBackdrop'), aside=$('#sidebar');
+    if(!toggle||!aside) return;
+    var setOpen=function(open){
+      document.body.classList.toggle('nav-open',open);
+      toggle.setAttribute('aria-expanded',open?'true':'false');
+      toggle.setAttribute('aria-label',open?'关闭章节导航':'打开章节导航');
+    };
+    toggle.addEventListener('click',function(){ setOpen(!document.body.classList.contains('nav-open')); });
+    if(back) back.addEventListener('click',function(){ setOpen(false); });
+    $$('.sb-nav a,.sb-brand,.sb-top').forEach(function(a){ a.addEventListener('click',function(){ setOpen(false); }); });
+    document.addEventListener('keydown',function(e){
+      if(e.key==='Escape' && document.body.classList.contains('nav-open')) setOpen(false);
+    });
+    window.addEventListener('resize',function(){
+      if(window.innerWidth>980 && document.body.classList.contains('nav-open')) setOpen(false);
+    });
+  })();
+
+  /* ---------- 趋势折线图 ---------- */
+  (function(){
+    var svg=$('#trendChart'), tip=$('#chartTip'), wrap=$('#chartWrap');
+    if(!svg||!wrap) return;
+    var data=[
+      ['11/01',118],['11/08',136],['11/15',158],['11/22',186],['11/29',170],
+      ['12/06',142],['12/13',116],['12/20',98],['12/27',84],
+      ['01/03',90],['01/10',102],['01/17',112],['01/24',126],['01/31',142],
+      ['02/07',120],['02/14',96],['02/21',110],['02/28',168],
+      ['03/07',212],['03/14',240],['03/21',234],['03/28',222]
+    ];
+    var W=1000,H=420,L=56,R=26,T=30,B=46,minV=60,maxV=270;
+    function px(i){return L+(W-L-R)*i/(data.length-1);}
+    function py(v){return T+(H-T-B)*(1-(v-minV)/(maxV-minV));}
+    var s='';
+    s+='<defs><linearGradient id="areaG" x1="0" y1="0" x2="0" y2="1">';
+    s+='<stop offset="0" stop-color="#9c1a12" stop-opacity=".20"/><stop offset="1" stop-color="#9c1a12" stop-opacity="0"/></linearGradient></defs>';
+    [100,150,200,250].forEach(function(v){
+      s+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+py(v)+'" y2="'+py(v)+'" stroke="rgba(28,14,11,.09)" stroke-dasharray="4 6"/>';
+      s+='<text x="'+(L-12)+'" y="'+(py(v)+4.5)+'" text-anchor="end" font-family="Barlow Condensed,sans-serif" font-size="15" fill="rgba(28,14,11,.42)">'+v+'</text>';
+    });
+    s+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+(H-B)+'" y2="'+(H-B)+'" stroke="rgba(28,14,11,.28)"/>';
+    /* 区域 + 折线 */
+    var d='',ar='';
+    data.forEach(function(p,i){
+      d+=(i?' L':'M')+px(i).toFixed(1)+' '+py(p[1]).toFixed(1);
+    });
+    ar=d+' L'+px(data.length-1).toFixed(1)+' '+(H-B)+' L'+px(0).toFixed(1)+' '+(H-B)+' Z';
+    s+='<path d="'+ar+'" fill="url(#areaG)"/>';
+    s+='<path d="'+d+'" fill="none" stroke="#9c1a12" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>';
+    /* 关键节点 */
+    var marks=[['01/31','小年'],['02/07','除夕'],['02/14','初七'],['02/21','元宵']];
+    marks.forEach(function(m){
+      var i=-1;
+      data.forEach(function(p,k){if(p[0]===m[0]) i=k;});
+      if(i<0) return;
+      var x=px(i),y=py(data[i][1]);
+      s+='<line x1="'+x.toFixed(1)+'" x2="'+x.toFixed(1)+'" y1="'+(y-6).toFixed(1)+'" y2="'+(H-B)+'" stroke="rgba(195,155,82,.75)" stroke-width="1.5" stroke-dasharray="3 4"/>';
+      s+='<circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="6" fill="#f6f0e4" stroke="#c39b52" stroke-width="3"/>';
+      s+='<text x="'+x.toFixed(1)+'" y="'+(y-16).toFixed(1)+'" text-anchor="middle" font-family="Barlow Condensed,sans-serif" font-size="15" fill="#8a6a2e" letter-spacing="1">'+m[1]+'</text>';
+    });
+    /* 数据点 */
+    data.forEach(function(p,i){
+      s+='<circle cx="'+px(i).toFixed(1)+'" cy="'+py(p[1]).toFixed(1)+'" r="4" fill="#fffdf8" stroke="#9c1a12" stroke-width="2.4"/>';
+    });
+    /* X 轴标签 */
+    data.forEach(function(p,i){
+      if(i%2!==0) return;
+      s+='<text x="'+px(i).toFixed(1)+'" y="'+(H-B+24)+'" text-anchor="middle" font-family="Barlow Condensed,sans-serif" font-size="14" fill="rgba(28,14,11,.5)">'+p[0]+'</text>';
+    });
+    s+='<line id="chGuide" x1="0" y1="'+T+'" x2="0" y2="'+(H-B)+'" stroke="rgba(28,14,11,.28)" stroke-width="1" stroke-dasharray="4 4" opacity="0"/>';
+    s+='<circle id="chDot" r="7" fill="#9c1a12" opacity="0"/>';
+    svg.innerHTML=s;
+
+    var guide=svg.querySelector('#chGuide'), dot=svg.querySelector('#chDot');
+    var vbW=W,vbH=H;
+
+    function show(i){
+      var x=px(i), y=py(data[i][1]);
+      guide.setAttribute('x1',x); guide.setAttribute('x2',x); guide.setAttribute('opacity','1');
+      dot.setAttribute('cx',x); dot.setAttribute('cy',y); dot.setAttribute('opacity','1');
+      tip.innerHTML='<span>'+fmtWeek(data[i][0])+'</span> · 销量指数 <b>'+data[i][1]+'</b>';
+      tip.style.left=(x/vbW*100)+'%';
+      tip.style.top=(y/vbH*100)+'%';
+      tip.style.opacity='1';
     }
-  }catch(e){}
+    function hide(){
+      guide.setAttribute('opacity','0'); dot.setAttribute('opacity','0'); tip.style.opacity='0';
+    }
+    function fmtWeek(lbl){
+      var m=lbl.split('/');
+      return parseInt(m[0],10)+' 月 '+parseInt(m[1],10)+' 日';
+    }
+    function pick(ev){
+      var r=svg.getBoundingClientRect();
+      var x=(ev.clientX-r.left)/r.width*vbW;
+      var best=0,bd=1e9;
+      data.forEach(function(p,i){
+        var dist=Math.abs(px(i)-x);
+        if(dist<bd){bd=dist;best=i;}
+      });
+      show(best);
+    }
+    svg.addEventListener('pointermove',pick);
+    svg.addEventListener('pointerdown',pick);
+    svg.addEventListener('pointerleave',hide);
+  })();
+
+  /* ---------- 备货量计算器 ---------- */
+  (function(){
+    var sEl=$('#cSales'), kEl=$('#cStock'), cEl=$('#cCoef');
+    var exp=$('#cExp'), num=$('#cNum'), vd=$('#cVerdict');
+    if(!sEl||!kEl||!cEl) return;
+    var chips=$$('.chip-btn');
+    function calc(){
+      var s=parseFloat(sEl.value), k=parseFloat(kEl.value), c=parseFloat(cEl.value);
+      if(isNaN(s)) s=0; if(isNaN(k)) k=0; if(isNaN(c)) c=0;
+      var need=Math.ceil(s*c*58-k);
+      exp.textContent=s+' × '+c+' × 58 − '+k;
+      num.textContent=need>0?need:0;
+      if(need>0){
+        vd.textContent='需补货 '+need+' 件（按 58 天口径）。建议在 1 月 20 日前完成生产并锁定头程舱位。';
+      }else{
+        vd.textContent='现有库存已覆盖 58 天，无需补货。请继续按周盯紧库存天数。';
+      }
+    }
+    [sEl,kEl,cEl].forEach(function(el){
+      el.addEventListener('input',function(){
+        if(el===cEl){
+          chips.forEach(function(b){b.classList.toggle('on',b.getAttribute('data-c')===cEl.value);});
+        }
+        calc();
+      });
+    });
+    chips.forEach(function(b){
+      b.addEventListener('click',function(){
+        cEl.value=b.getAttribute('data-c');
+        chips.forEach(function(x){x.classList.remove('on');});
+        b.classList.add('on');
+        calc();
+      });
+    });
+    calc();
+  })();
+
+  /* ---------- 健康分模拟器 ---------- */
+  (function(){
+    var rng=$('#ssRange'), num=$('#ssNum'), st=$('#ssStatus');
+    if(!rng||!st) return;
+    function draw(){
+      var v=parseInt(rng.value,10);
+      num.textContent=v;
+      var txt='', sub='', color='var(--ink)';
+      if(v>=70){
+        txt='健康区 · 达到春节目标（店铺 + 爆旺款 &gt; 70）';
+        sub='可正常报名活动，加站不受限；继续守住不售罄。';
+        color='#3f6a45';
+      }else if(v>=60){
+        txt='可正常报名 · 但还没到 70 分目标线';
+        sub='商品维度若低于 60，该商品仍不能报名；目标是把店铺和爆旺款都顶到 70 以上。';
+        color='#8a6a2e';
+      }else if(v>=50){
+        txt='商品不可报名活动';
+        sub='店铺分 &lt;60，全店商品失去活动报名资格；≥50 仍可保住加站资格（美国）。';
+        color='var(--crimson)';
+      }else{
+        txt='不可报名活动 · 美国不可新增加站';
+        sub='店铺分 &lt;50：全店商品不可报名活动，美国站点已加站不受影响，但新增加站会被拦截。';
+        color='var(--crimson)';
+      }
+      st.innerHTML=txt+'<small>'+sub+'</small>';
+      st.style.color=color;
+    }
+    rng.addEventListener('input',draw);
+    draw();
+  })();
+
+  /* ---------- 30 天售罄演示条 ---------- */
+  (function(){
+    $$('.g30').forEach(function(box){
+      var kind=box.getAttribute('data-kind');
+      var cls=[];
+      for(var i=0;i<30;i++) cls.push('');
+      if(kind==='a'){
+        /* 3 次售罄：第 6、14、22 天 */
+        [6,14,22].forEach(function(d){
+          cls[d]='sellout';
+          cls[d+1]='short';
+        });
+      }else{
+        /* 1 次售罄后持续缺货 */
+        cls[8]='sellout';
+        for(var j=9;j<30;j++) cls[j]='short';
+      }
+      box.innerHTML=cls.map(function(c){
+        return '<i class="'+c+'"></i>';
+      }).join('');
+    });
+  })();
+
+  /* ---------- 行动清单 ---------- */
+  (function(){
+    var boxes=$$('.check input');
+    var bar=$('#ckBar'), done=$('#ckDone'), reset=$('#ckReset');
+    if(!boxes.length) return;
+    var KEY='sp2027-ck';
+    function read(){
+      try{return JSON.parse(localStorage.getItem(KEY)||'{}');}catch(e){return {};}
+    }
+    function save(obj){
+      try{localStorage.setItem(KEY,JSON.stringify(obj));}catch(e){}
+    }
+    var state=read();
+    boxes.forEach(function(b){
+      if(state[b.getAttribute('data-k')]) b.checked=true;
+    });
+    function refresh(){
+      var n=0, obj={};
+      boxes.forEach(function(b){
+        if(b.checked) n++;
+        obj[b.getAttribute('data-k')]=b.checked;
+      });
+      bar.style.width=(n/boxes.length*100)+'%';
+      done.textContent=n;
+      return obj;
+    }
+    boxes.forEach(function(b){
+      b.addEventListener('change',function(){
+        var obj=refresh();
+        save(obj);
+      });
+    });
+    refresh();
+    if(reset){
+      reset.addEventListener('click',function(){
+        boxes.forEach(function(b){b.checked=false;});
+        refresh(); save({});
+      });
+    }
+  })();
 })();
 </script>
-
-  <!-- ================= 底部：协议入口 ================= -->
-  <footer class="site-footer">
-    <span class="sf-copy" id="sf-copyright"></span>
-    <nav class="sf-links">
-      <span class="sf-muted">条款：</span>
-      <a href="#" class="legal-link" data-legal="disclaimer">免责声明</a><span class="sf-sep">|</span>
-      <a href="#" class="legal-link" data-legal="terms">用户协议</a><span class="sf-sep">|</span>
-      <a href="#" class="legal-link" data-legal="privacy">隐私与版权</a>
-    </nav>
-  </footer>
-  <script src="vendor/supabase.js?v=20261030I"></script>
-  <script src="js/config.js?v=20261030I"></script>
-  <script src="js/supabase.js?v=20261030I"></script>
-  <script src="js/track-menu.js?v=20261030I"></script>
-  <script src="js/common.js?v=20261030I"></script>
-  <script src="js/frontend.js?v=20261030I"></script>
 </body>
 </html>
